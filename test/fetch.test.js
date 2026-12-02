@@ -151,3 +151,40 @@ test("dstore fetch exits with an error and leaves the files alone when it fails"
 	assert.equal(fs.readFileSync(dir + "/dstore/json/iati_codes.json", "utf8"), "{ not json")
 	assert.equal(fs.readFileSync(dir + "/dstore/json/packages.json", "utf8"), packages)
 })
+
+test("dstore fetch crs rebuilds the tracked CRS files unchanged", function()
+{
+	const dir = scratchCopy()
+	const years = [2015, 2016, 2017, 2018, 2019]
+	const names = years.flatMap(function(year) { return ["crs_" + year + ".json", "crs_" + year + "_sectors.json"] })
+	removeJson(dir, names)
+
+	const result = dstore(dir, "fetch", "crs")
+	assert.equal(result.status, 0, result.stdout + result.stderr)
+	for(const name of names)
+	{
+		assert.equal(fs.readFileSync(dir + "/dstore/json/" + name, "utf8"),
+			fs.readFileSync(root + "/dstore/json/" + name, "utf8"), name + " differs")
+	}
+})
+
+test("dstore fetch crs explains what is missing without iati_codes.json", function()
+{
+	const dir = scratchCopy()
+	removeJson(dir, ["iati_codes.json"])
+
+	const result = dstore(dir, "fetch", "crs")
+	assert.notEqual(result.status, 0, "should exit with an error")
+	assert.match(result.stderr, /needs json\/iati_codes.json, run "dstore fetch" first/)
+})
+
+test("dstore fetch crs reports a broken iati_codes.json as it is", function()
+{
+	const dir = scratchCopy()
+	fs.writeFileSync(dir + "/dstore/json/iati_codes.json", "{ not json")
+
+	const result = dstore(dir, "fetch", "crs")
+	assert.notEqual(result.status, 0, "should exit with an error")
+	assert.doesNotMatch(result.stderr, /run "dstore fetch" first/)
+	assert.match(result.stderr, /JSON/)
+})

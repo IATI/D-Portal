@@ -96,6 +96,100 @@ iati_codes.fetch = async function(opts){
 }
 
 
+// Convert the OECD CRS figures in csv/crs_<year>.csv and crs_<year>_sectors.csv
+// into json/crs_<year>.json and crs_<year>_sectors.json, for "dstore fetch crs".
+// They change only when someone updates the CSVs, so the nightly fetch doesn't
+// run this, and the JSON files are tracked. codes must hold rev_crs_funders and
+// rev_crs_countries, which the nightly fetch builds from crs_funders.csv and
+// crs_countries.csv into json/iati_codes.json.
+iati_codes.fetch_crs = async function(codes){
+
+	for(var year=2015;year<=2019;year++)
+	{
+
+		console.log("Parsing csv/crs_"+year+".csv")
+		console.log(import.meta.dirname+"/../csv/crs_"+year+".csv")
+
+		var lines=papa.parse( fs.readFileSync(import.meta.dirname+"/../csv/crs_"+year+".csv",{encoding:"utf8"}) ).data;
+
+		var o={};
+
+		var head=[];
+		for(var i=0;i<lines[0].length;i++)
+		{
+			var v=lines[0][i];
+			head[i]=codes.rev_crs_funders[ v.trim() ];
+		}
+
+		for(var i=1;i<lines.length;i++)
+		{
+			var v=lines[i];
+			var a=codes.rev_crs_countries[ v[0].trim() ];
+			if(a)
+			{
+				var t={};
+				o[a]=t;
+				for(var j=0;j<v.length;j++)
+				{
+					var h=head[j];
+					if(h)
+					{
+						var n=Number(v[j]);
+						if(n)
+						{
+							t[h]=Math.round(n*1000000); // convert to usd, from millions of usd
+						}
+					}
+				}
+			}
+		}
+		console.log("Writing json/crs_"+year+".json")
+		fs.writeFileSync(import.meta.dirname+"/../json/crs_"+year+".json",json_stringify(o,{ space: ' ' }));
+
+
+
+		console.log("Parsing csv/crs_"+year+"_sectors.csv")
+
+		var lines=papa.parse( fs.readFileSync(import.meta.dirname+"/../csv/crs_"+year+"_sectors.csv",{encoding:"utf8"}) ).data;
+
+		var o={};
+
+		var head=[];
+		for(var i=0;i<lines[0].length;i++)
+		{
+			var v=lines[0][i];
+			head[i]=v.trim();
+		}
+	//	ls(head);
+
+		for(var i=1;i<lines.length;i++)
+		{
+			var v=lines[i];
+			var a=v[1]||"" ; a=codes.rev_crs_countries[ a.trim() ];
+			if(a)
+			{
+				var t={};
+				o[a]=t;
+				for(var j=2;j<v.length;j++)
+				{
+					var h=head[j];
+					if(h)
+					{
+						var n=Number(v[j]);
+						if(n)
+						{
+							t[h]=Math.round(n*1000000); // convert to usd, from millions of usd
+						}
+					}
+				}
+			}
+		}
+		console.log("Writing json/crs_"+year+"_sectors.json")
+		fs.writeFileSync(import.meta.dirname+"/../json/crs_"+year+"_sectors.json",json_stringify(o,{ space: ' ' }));
+	}
+}
+
+
 // fetch the code lists into codes, returns the names of the downloaded lists
 iati_codes.fetch1 = async function(codes){
 
@@ -430,91 +524,6 @@ iati_codes.fetch1 = async function(codes){
 	codes.crs_countries=o;
 	codes.rev_crs_countries=r;
 
-
-
-	for(var year=2015;year<=2019;year++)
-	{
-
-		console.log("Parsing csv/crs_"+year+".csv")
-		console.log(import.meta.dirname+"/../csv/crs_"+year+".csv")
-
-		var lines=papa.parse( fs.readFileSync(import.meta.dirname+"/../csv/crs_"+year+".csv",{encoding:"utf8"}) ).data;
-
-		var o={};
-
-		var head=[];
-		for(var i=0;i<lines[0].length;i++)
-		{
-			var v=lines[0][i];
-			head[i]=codes.rev_crs_funders[ v.trim() ];
-		}
-
-		for(var i=1;i<lines.length;i++)
-		{
-			var v=lines[i];
-			var a=codes.rev_crs_countries[ v[0].trim() ];
-			if(a)
-			{
-				var t={};
-				o[a]=t;
-				for(var j=0;j<v.length;j++)
-				{
-					var h=head[j];
-					if(h)
-					{
-						var n=Number(v[j]);
-						if(n)
-						{
-							t[h]=Math.round(n*1000000); // convert to usd, from millions of usd
-						}
-					}
-				}
-			}
-		}
-		console.log("Writing json/crs_"+year+".json")
-		fs.writeFileSync(import.meta.dirname+"/../json/crs_"+year+".json",json_stringify(o,{ space: ' ' }));
-
-
-
-		console.log("Parsing csv/crs_"+year+"_sectors.csv")
-
-		var lines=papa.parse( fs.readFileSync(import.meta.dirname+"/../csv/crs_"+year+"_sectors.csv",{encoding:"utf8"}) ).data;
-
-		var o={};
-
-		var head=[];
-		for(var i=0;i<lines[0].length;i++)
-		{
-			var v=lines[0][i];
-			head[i]=v.trim();
-		}
-	//	ls(head);
-
-		for(var i=1;i<lines.length;i++)
-		{
-			var v=lines[i];
-			var a=v[1]||"" ; a=codes.rev_crs_countries[ a.trim() ];
-			if(a)
-			{
-				var t={};
-				o[a]=t;
-				for(var j=2;j<v.length;j++)
-				{
-					var h=head[j];
-					if(h)
-					{
-						var n=Number(v[j]);
-						if(n)
-						{
-							t[h]=Math.round(n*1000000); // convert to usd, from millions of usd
-						}
-					}
-				}
-			}
-		}
-		console.log("Writing json/crs_"+year+"_sectors.json")
-		fs.writeFileSync(import.meta.dirname+"/../json/crs_"+year+"_sectors.json",json_stringify(o,{ space: ' ' }));
-	}
 
 
 
