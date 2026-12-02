@@ -32,7 +32,7 @@ after(function()
 
 // the files the nightly fetches write
 const fetched = ["dstore/json/iati_codes.json", "dstore/json/packages.json", "dstore/json/validhash.json",
-	"dstore/json/publishers.json", "dstore/json/curl.txt", "dflat/json/codelists.json"]
+	"dstore/json/publishers.json", "dflat/json/codelists.json"]
 
 // a scratch copy of what bin/seed and dstore need, with none of the fetched
 // files in dstore/json

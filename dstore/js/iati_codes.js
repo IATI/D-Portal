@@ -71,24 +71,14 @@ iati_codes.fetch = async function(opts){
 
 	var packages=fetched.packages
 
-	var cc=[]
 	var validhash={}
 	for( var slug in packages)
 	{
-		var dataset=packages[slug]
-		validhash[slug]=dataset.id
-		var safeslug=slug.replace(/[^0-9a-zA-Z\-_]/g, '_') // sanitize the slug just in case
-		var url=dataset.resources && dataset.resources[0] && dataset.resources[0].url
-		if(url)
-		{
-			url=url.split(" ").join("%20") // spaces in urls breaks curl
-			cc.push("curl -k -L -o "+safeslug+".xml \""+url+"\" \n")
-		}
+		validhash[slug]=packages[slug].id
 	}
 
 	fetch_util.write_files(import.meta.dirname+"/../json",{
 		"packages.json"   : json_stringify(packages,{ space: ' ' }),
-		"curl.txt"        : cc.join(""),
 		"validhash.json"  : json_stringify(validhash,{ space: ' ' }),
 		"iati_codes.json" : json_stringify(codes,{ space: ' ' }),
 		"publishers.json" : json_stringify(fetched.publishers,{ space: ' ' }),

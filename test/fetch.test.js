@@ -15,7 +15,7 @@ import * as path from "node:path"
 const root = path.resolve(import.meta.dirname, "..")
 
 // the files "dstore fetch" writes
-const fetched = ["iati_codes.json", "packages.json", "validhash.json", "publishers.json", "curl.txt"]
+const fetched = ["iati_codes.json", "packages.json", "validhash.json", "publishers.json"]
 
 const scratchDirs = []
 
