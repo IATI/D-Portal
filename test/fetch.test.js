@@ -143,7 +143,9 @@ test("dstore fetch exits with an error and leaves the files alone when it fails"
 	const dir = scratchCopy()
 	// a broken iati_codes.json makes fetch fail before any download, so this needs no network
 	fs.writeFileSync(dir + "/dstore/json/iati_codes.json", "{ not json")
-	const packages = fs.readFileSync(dir + "/dstore/json/packages.json", "utf8")
+	// packages.json is not tracked, so a fresh checkout (CI) has none; write one
+	const packages = JSON.stringify({ "some-dataset": { id: "some-id" } })
+	fs.writeFileSync(dir + "/dstore/json/packages.json", packages)
 
 	const result = dstore(dir, "fetch")
 	assert.notEqual(result.status, 0, "should exit with an error")
