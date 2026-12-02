@@ -38172,7 +38172,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 705
+    "value": 706
    },
    {
     "key": "country",
@@ -38874,7 +38874,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 72
+    "value": 73
    },
    {
     "key": "country",
@@ -40200,7 +40200,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 245
+    "value": 246
    },
    {
     "key": "country",
@@ -41058,7 +41058,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 151
+    "value": 152
    },
    {
     "key": "country",
@@ -43004,7 +43004,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 260
+    "value": 261
    },
    {
     "key": "country",
@@ -43238,7 +43238,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 153
+    "value": 154
    },
    {
     "key": "country",
@@ -44096,7 +44096,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 49
+    "value": 50
    },
    {
     "key": "country",
@@ -44330,7 +44330,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 3
+    "value": 4
    },
    {
     "key": "country",
@@ -269808,7 +269808,7 @@
    },
    {
     "key": "iati_version",
-    "value": "2.02"
+    "value": "2.03"
    },
    {
     "key": "language",
@@ -279837,6 +279837,84 @@
   ],
   "state": "active",
   "title": "fao-org",
+  "type": "dataset"
+ },
+ "farnebofhsk-activity-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "activity_count",
+    "value": 1
+   },
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": "activity"
+   },
+   {
+    "key": "iati_version",
+    "value": "2.03"
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "58d09b28-2e11-4e6e-a207-2f23d70236b4",
+  "license_id": "odc-pddl",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "farnebofhsk-activity-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2026-11-19T08:25:00+00:00",
+   "description": "",
+   "id": "0724fcf9-06fb-46f5-a93b-58019d33e3bd",
+   "image_url": null,
+   "is_organization": true,
+   "name": "farnebofhsk",
+   "state": "active",
+   "title": "Färnebo folkhögskola",
+   "type": "organization"
+  },
+  "owner_org": "0724fcf9-06fb-46f5-a93b-58019d33e3bd",
+  "private": false,
+  "publisher_country": "SE",
+  "publisher_iati_id": "SE-ON-885501-0453",
+  "publisher_organization_type": "80",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/xml/mergedActivityXml/farnebofhsk-activities.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "farnebofhsk-activity-publisher",
   "type": "dataset"
  },
  "farnebofhsk-organisation-publisher": {
@@ -318398,7 +318476,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2940
+    "value": 2939
    },
    {
     "key": "country",
@@ -413239,6 +413317,84 @@
   "title": "imlu-organisation",
   "type": "dataset"
  },
+ "impact_initiatives-activity-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "activity_count",
+    "value": 19
+   },
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": "activity"
+   },
+   {
+    "key": "iati_version",
+    "value": "2.03"
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "250f4bb6-3027-4833-b661-dfae2d23bda4",
+  "license_id": "odc-by",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "impact_initiatives-activity-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2025-12-01T11:36:00+00:00",
+   "description": "",
+   "id": "9b851a66-6c6b-4981-b783-5c6688bd550b",
+   "image_url": null,
+   "is_organization": true,
+   "name": "impact_initiatives",
+   "state": "active",
+   "title": "IMPACT Initiatives",
+   "type": "organization"
+  },
+  "owner_org": "9b851a66-6c6b-4981-b783-5c6688bd550b",
+  "private": false,
+  "publisher_country": "CH",
+  "publisher_iati_id": "XM-OCHA-HPC9829",
+  "publisher_organization_type": "21",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/xml/mergedActivityXml/impact_initiatives-activities.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "impact_initiatives-activity-publisher",
+  "type": "dataset"
+ },
  "impact_initiatives-org": {
   "author": null,
   "author_email": null,
@@ -418266,7 +418422,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2457
+    "value": 2454
    },
    {
     "key": "country",
@@ -418500,7 +418656,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 427
+    "value": 444
    },
    {
     "key": "country",
@@ -438315,6 +438471,80 @@
   "title": "ksrelief291-al",
   "type": "dataset"
  },
+ "ksrelief291-au": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": null
+   },
+   {
+    "key": "iati_version",
+    "value": null
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "4dfcbe1c-e1d3-4745-80cf-83b1d59dcd93",
+  "license_id": "cc-by",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "ksrelief291-au",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2025-12-01T11:38:00+00:00",
+   "description": "",
+   "id": "06c0e21d-1f67-48d4-8d50-8078a4e2d2bc",
+   "image_url": null,
+   "is_organization": true,
+   "name": "ksrelief291",
+   "state": "active",
+   "title": "King Salman Humanitarian Aid and Relief Centre",
+   "type": "organization"
+  },
+  "owner_org": "06c0e21d-1f67-48d4-8d50-8078a4e2d2bc",
+  "private": false,
+  "publisher_country": "SA",
+  "publisher_iati_id": "XM-OCHA-HPC6770",
+  "publisher_organization_type": "10",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://aidstream.s3.us-west-2.amazonaws.com/xml/ksrelief291-au.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "ksrelief291-au",
+  "type": "dataset"
+ },
  "ksrelief291-az": {
   "author": null,
   "author_email": null,
@@ -439095,6 +439325,80 @@
   "title": "ksrelief291-cd",
   "type": "dataset"
  },
+ "ksrelief291-cf": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": null
+   },
+   {
+    "key": "iati_version",
+    "value": null
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "20f5b683-05d3-4ad0-a9b8-e1935567f5a3",
+  "license_id": "cc-by",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "ksrelief291-cf",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2025-12-01T11:38:00+00:00",
+   "description": "",
+   "id": "06c0e21d-1f67-48d4-8d50-8078a4e2d2bc",
+   "image_url": null,
+   "is_organization": true,
+   "name": "ksrelief291",
+   "state": "active",
+   "title": "King Salman Humanitarian Aid and Relief Centre",
+   "type": "organization"
+  },
+  "owner_org": "06c0e21d-1f67-48d4-8d50-8078a4e2d2bc",
+  "private": false,
+  "publisher_country": "SA",
+  "publisher_iati_id": "XM-OCHA-HPC6770",
+  "publisher_organization_type": "10",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://aidstream.s3.us-west-2.amazonaws.com/xml/ksrelief291-cf.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "ksrelief291-cf",
+  "type": "dataset"
+ },
  "ksrelief291-cg": {
   "author": null,
   "author_email": null,
@@ -439249,6 +439553,80 @@
   ],
   "state": "active",
   "title": "ksrelief291-ci",
+  "type": "dataset"
+ },
+ "ksrelief291-cl": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": null
+   },
+   {
+    "key": "iati_version",
+    "value": null
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "997cc861-fc5d-49db-8f27-b193fb353c52",
+  "license_id": "cc-by",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "ksrelief291-cl",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2025-12-01T11:38:00+00:00",
+   "description": "",
+   "id": "06c0e21d-1f67-48d4-8d50-8078a4e2d2bc",
+   "image_url": null,
+   "is_organization": true,
+   "name": "ksrelief291",
+   "state": "active",
+   "title": "King Salman Humanitarian Aid and Relief Centre",
+   "type": "organization"
+  },
+  "owner_org": "06c0e21d-1f67-48d4-8d50-8078a4e2d2bc",
+  "private": false,
+  "publisher_country": "SA",
+  "publisher_iati_id": "XM-OCHA-HPC6770",
+  "publisher_organization_type": "10",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://aidstream.s3.us-west-2.amazonaws.com/xml/ksrelief291-cl.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "ksrelief291-cl",
   "type": "dataset"
  },
  "ksrelief291-cm": {
@@ -439561,6 +439939,80 @@
   ],
   "state": "active",
   "title": "ksrelief291-cr",
+  "type": "dataset"
+ },
+ "ksrelief291-cu": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": null
+   },
+   {
+    "key": "iati_version",
+    "value": null
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "19c5a26b-1640-45f9-9e93-bdd4b6ea6fa8",
+  "license_id": "cc-by",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "ksrelief291-cu",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2025-12-01T11:38:00+00:00",
+   "description": "",
+   "id": "06c0e21d-1f67-48d4-8d50-8078a4e2d2bc",
+   "image_url": null,
+   "is_organization": true,
+   "name": "ksrelief291",
+   "state": "active",
+   "title": "King Salman Humanitarian Aid and Relief Centre",
+   "type": "organization"
+  },
+  "owner_org": "06c0e21d-1f67-48d4-8d50-8078a4e2d2bc",
+  "private": false,
+  "publisher_country": "SA",
+  "publisher_iati_id": "XM-OCHA-HPC6770",
+  "publisher_organization_type": "10",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://aidstream.s3.us-west-2.amazonaws.com/xml/ksrelief291-cu.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "ksrelief291-cu",
   "type": "dataset"
  },
  "ksrelief291-dj": {
@@ -441745,6 +442197,80 @@
   ],
   "state": "active",
   "title": "ksrelief291-km",
+  "type": "dataset"
+ },
+ "ksrelief291-kr": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": null
+   },
+   {
+    "key": "iati_version",
+    "value": null
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "7419d082-8614-4bbc-8e43-1ffee6b34011",
+  "license_id": "cc-by",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "ksrelief291-kr",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2025-12-01T11:38:00+00:00",
+   "description": "",
+   "id": "06c0e21d-1f67-48d4-8d50-8078a4e2d2bc",
+   "image_url": null,
+   "is_organization": true,
+   "name": "ksrelief291",
+   "state": "active",
+   "title": "King Salman Humanitarian Aid and Relief Centre",
+   "type": "organization"
+  },
+  "owner_org": "06c0e21d-1f67-48d4-8d50-8078a4e2d2bc",
+  "private": false,
+  "publisher_country": "SA",
+  "publisher_iati_id": "XM-OCHA-HPC6770",
+  "publisher_organization_type": "10",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://aidstream.s3.us-west-2.amazonaws.com/xml/ksrelief291-kr.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "ksrelief291-kr",
   "type": "dataset"
  },
  "ksrelief291-kz": {
@@ -444623,6 +445149,80 @@
   ],
   "state": "active",
   "title": "ksrelief291-ss",
+  "type": "dataset"
+ },
+ "ksrelief291-st": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": null
+   },
+   {
+    "key": "iati_version",
+    "value": null
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "150b66dd-6905-4ba9-bea8-9fc687afff53",
+  "license_id": "cc-by",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "ksrelief291-st",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2025-12-01T11:38:00+00:00",
+   "description": "",
+   "id": "06c0e21d-1f67-48d4-8d50-8078a4e2d2bc",
+   "image_url": null,
+   "is_organization": true,
+   "name": "ksrelief291",
+   "state": "active",
+   "title": "King Salman Humanitarian Aid and Relief Centre",
+   "type": "organization"
+  },
+  "owner_org": "06c0e21d-1f67-48d4-8d50-8078a4e2d2bc",
+  "private": false,
+  "publisher_country": "SA",
+  "publisher_iati_id": "XM-OCHA-HPC6770",
+  "publisher_organization_type": "10",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://aidstream.s3.us-west-2.amazonaws.com/xml/ksrelief291-st.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "ksrelief291-st",
   "type": "dataset"
  },
  "ksrelief291-sv": {
@@ -451321,6 +451921,80 @@
   ],
   "state": "active",
   "title": "legacy_landscapes_fund-organisation-publisher",
+  "type": "dataset"
+ },
+ "legis-organisation-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": "organisation"
+   },
+   {
+    "key": "iati_version",
+    "value": "2.03"
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "e5841a27-7864-4dda-a0a4-3f0beaa42f53",
+  "license_id": "cc-by",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "legis-organisation-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2026-07-31T15:42:00+00:00",
+   "description": "",
+   "id": "730c2c2e-83d6-dc47-0cd2-6a6cc2a21715",
+   "image_url": null,
+   "is_organization": true,
+   "name": "legis",
+   "state": "active",
+   "title": "Asociación para el Desarrollo Legislativo y la Democracia  (LEGIS)",
+   "type": "organization"
+  },
+  "owner_org": "730c2c2e-83d6-dc47-0cd2-6a6cc2a21715",
+  "private": false,
+  "publisher_country": "GT",
+  "publisher_iati_id": "GT-NIT-3534423-7",
+  "publisher_organization_type": "80",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/organizationXmlFiles/legis-organisation.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "legis-organisation-publisher",
   "type": "dataset"
  },
  "lei-activities": {
@@ -520640,7 +521314,7 @@
   "private": false,
   "publisher_country": "IN",
   "publisher_iati_id": "IN-PAN-AAETN9841L",
-  "publisher_organization_type": "22",
+  "publisher_organization_type": "21",
   "publisher_source_type": "",
   "resources": [
    {
@@ -520714,7 +521388,7 @@
   "private": false,
   "publisher_country": "IN",
   "publisher_iati_id": "IN-PAN-AAETN9841L",
-  "publisher_organization_type": "22",
+  "publisher_organization_type": "21",
   "publisher_source_type": "",
   "resources": [
    {
@@ -558383,80 +559057,6 @@
   "title": "phfi-organisation-publisher",
   "type": "dataset"
  },
- "phi-activity-publisher": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": null
-   },
-   {
-    "key": "iati_version",
-    "value": null
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "881e574c-6fe3-46da-8aca-a540b731a061",
-  "license_id": "",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "phi-activity-publisher",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2026-03-09T08:48:00+00:00",
-   "description": "",
-   "id": "1e9e6abd-1d30-7a05-bd0c-69ae89d3c39a",
-   "image_url": null,
-   "is_organization": true,
-   "name": "phi",
-   "state": "active",
-   "title": "Pediatric Health Initiative",
-   "type": "organization"
-  },
-  "owner_org": "1e9e6abd-1d30-7a05-bd0c-69ae89d3c39a",
-  "private": false,
-  "publisher_country": "SE",
-  "publisher_iati_id": "SE-ON-802521-8119",
-  "publisher_organization_type": "22",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://iatipublisher-prod.s3.amazonaws.com/xml/mergedActivityXml/phi-activities.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "phi-activity-publisher",
-  "type": "dataset"
- },
  "phi-organisation-publisher": {
   "author": null,
   "author_email": null,
@@ -559692,7 +560292,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2
+    "value": 3
    },
    {
     "key": "country",
@@ -586939,6 +587539,80 @@
   "title": "samdhana_institute-organisation",
   "type": "dataset"
  },
+ "samrc-organisation-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": "organisation"
+   },
+   {
+    "key": "iati_version",
+    "value": "2.03"
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "0599dbaa-a4a3-4d64-830b-e2db5cf9001b",
+  "license_id": "odc-by",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "samrc-organisation-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2025-12-01T11:38:00+00:00",
+   "description": "",
+   "id": "56678fc8-47ef-417f-a2d7-86de1b984cde",
+   "image_url": null,
+   "is_organization": true,
+   "name": "samrc",
+   "state": "active",
+   "title": "South African Medical Research Council",
+   "type": "organization"
+  },
+  "owner_org": "56678fc8-47ef-417f-a2d7-86de1b984cde",
+  "private": false,
+  "publisher_country": "ZA",
+  "publisher_iati_id": "XI-GRID-grid.415021.3",
+  "publisher_organization_type": "80",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/organizationXmlFiles/samrc-organisation.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "samrc-organisation-publisher",
+  "type": "dataset"
+ },
  "sanpud-activity": {
   "author": null,
   "author_email": null,
@@ -602820,7 +603494,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1125
+    "value": 940
    },
    {
     "key": "country",
@@ -602898,7 +603572,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1429
+    "value": 1418
    },
    {
     "key": "country",
@@ -603054,7 +603728,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1655
+    "value": 1807
    },
    {
     "key": "country",
@@ -603132,7 +603806,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1851
+    "value": 1764
    },
    {
     "key": "country",
@@ -603210,7 +603884,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1839
+    "value": 1761
    },
    {
     "key": "country",
@@ -603288,7 +603962,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1605
+    "value": 1809
    },
    {
     "key": "country",
@@ -603366,7 +604040,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2509
+    "value": 2363
    },
    {
     "key": "country",
@@ -603522,7 +604196,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2700
+    "value": 2678
    },
    {
     "key": "country",
@@ -603600,7 +604274,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2678
+    "value": 2700
    },
    {
     "key": "country",
@@ -603678,7 +604352,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2326
+    "value": 2700
    },
    {
     "key": "country",
@@ -603756,7 +604430,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2678
+    "value": 2454
    },
    {
     "key": "country",
@@ -603834,7 +604508,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 606
+    "value": 608
    },
    {
     "key": "country",
@@ -792413,154 +793087,6 @@
   ],
   "state": "active",
   "title": "uand_2020-activities",
-  "type": "dataset"
- },
- "uand_2020-activity-publisher": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": null
-   },
-   {
-    "key": "iati_version",
-    "value": null
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "17318ba0-9b79-4eff-b6cd-bad22c12441d",
-  "license_id": "odc-pddl",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "uand_2020-activity-publisher",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:40:00+00:00",
-   "description": "",
-   "id": "c39aed66-9c08-40fd-b4a6-b374e1de4866",
-   "image_url": null,
-   "is_organization": true,
-   "name": "uand_2020",
-   "state": "active",
-   "title": "Universidad de los Andes",
-   "type": "organization"
-  },
-  "owner_org": "c39aed66-9c08-40fd-b4a6-b374e1de4866",
-  "private": false,
-  "publisher_country": "CO",
-  "publisher_iati_id": "XI-GRID-grid.7247.6",
-  "publisher_organization_type": "80",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://iatipublisher-prod.s3.amazonaws.com/xml/mergedActivityXml/uand_2020-activities.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "uand_2020-activity-publisher",
-  "type": "dataset"
- },
- "uand_2020-organisation-publisher": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": null
-   },
-   {
-    "key": "iati_version",
-    "value": null
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "707d6511-5ede-4dff-a3c2-fef034bfeaa2",
-  "license_id": "odc-pddl",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "uand_2020-organisation-publisher",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:40:00+00:00",
-   "description": "",
-   "id": "c39aed66-9c08-40fd-b4a6-b374e1de4866",
-   "image_url": null,
-   "is_organization": true,
-   "name": "uand_2020",
-   "state": "active",
-   "title": "Universidad de los Andes",
-   "type": "organization"
-  },
-  "owner_org": "c39aed66-9c08-40fd-b4a6-b374e1de4866",
-  "private": false,
-  "publisher_country": "CO",
-  "publisher_iati_id": "XI-GRID-grid.7247.6",
-  "publisher_organization_type": "80",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://iatipublisher-prod.s3.amazonaws.com/organizationXmlFiles/uand_2020-organisation.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "uand_2020-organisation-publisher",
   "type": "dataset"
  },
  "uaq-activity-publisher": {
@@ -1022232,7 +1022758,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 19
+    "value": 17
    },
    {
     "key": "country",
