@@ -32,6 +32,7 @@ fi
 	TS
 
 /dportal/box/cron-build 2>&1
+cron_build_status=$?
 
 	TS
 
@@ -61,3 +62,11 @@ fi
 
 	TS
 
+# The steps after cron-build don't depend on it, so they ran anyway. Exit
+# with an error so the failure shows. Under systemd (the Ansible nightly unit)
+# the job is marked failed; under crontab the exit code is ignored, and only
+# the log shows it.
+if [ $cron_build_status -ne 0 ] ; then
+	echo "cron-build failed, see above"
+	exit 1
+fi

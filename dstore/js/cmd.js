@@ -25,6 +25,23 @@ let argv=minimist(process.argv.slice(2))
 global.argv=argv
 dstore_argv.parse(argv)
 
+// "fetch crs" converts the committed CRS CSVs, using the names in json/iati_codes.json
+if( argv._[0]=="fetch" && argv._[1]=="crs" )
+{
+	const iati_codes = (await import("./iati_codes.js")).default
+	const codes = await import("../json/iati_codes.json", { with:{ type:"json" } }).catch(function(e)
+	{
+		if( e.code=="ERR_MODULE_NOT_FOUND" )
+		{
+			console.error("dstore fetch crs needs json/iati_codes.json, run \"dstore fetch\" first")
+		}
+		console.error(e.message)
+		process.exit(1)
+	})
+	await iati_codes.fetch_crs(codes.default)
+	process.exit()
+}
+
 // fetch creates the json files that the modules below import, so run it first without them
 if( argv._[0]=="fetch" )
 {
@@ -168,6 +185,12 @@ const dstore_stats = (await import("./dstore_stats.js")).default
 		">	dstore fetch \n"+
 		"Fetch and update code lists.\n"+
 		"--force to accept a large fall in datasets or publishers since the last fetch.\n"+
+		"\n"+
+		">	dstore fetch crs \n"+
+		"Convert the OECD CRS figures in csv/crs_<year>.csv and crs_<year>_sectors.csv\n"+
+		"into json/, after updating those files. The nightly fetch does not do this.\n"+
+		"It uses the CRS donor and country names in json/iati_codes.json, so if\n"+
+		"csv/crs_funders.csv or crs_countries.csv changed, run \"dstore fetch\" first.\n"+
 		"\n"+
 		">	dstore import data.xml \n"+
 		"Import data from an iati xml file.\n"+

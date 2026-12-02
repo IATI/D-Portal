@@ -46,3 +46,13 @@ dflat/cronos
 dflat/dataflat
 dflat/dataiati
 
+# Fetched by each server's nightly job, not tracked: a tracked file must never
+# change overnight. A fresh checkout gets copies from dstore/json-seed and
+# dflat/json-seed (bin/seed). The .tmp files are left only if a fetch crashes.
+dstore/json/iati_codes.json
+dstore/json/packages.json
+dstore/json/validhash.json
+dstore/json/publishers.json
+dstore/json/*.tmp
+dflat/json/codelists.json
+dflat/json/*.tmp

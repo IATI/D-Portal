@@ -1,31 +1,52 @@
 cd `dirname $0`
 cd ..
 
+# Fetch the data this server needs, then rebuild and restart. The code is
+# deployed separately, so nothing is pulled, and the fetched files are not
+# tracked, so nothing is committed or pushed. Exits non-zero if anything
+# failed, so box/cron can report it.
+
 echo
 echo " Rebuilding javascript with latest data "
 echo
 
 source /dportal/box/env.sh
 
+failed=0
 
 echo
 echo "Get new json data"
 echo
 
-bin/pull
+dstore/dstore fetch             || { echo "cron-build: dstore fetch failed" ; failed=1 ; }
+dflat/dflat fetch codelists     || { echo "cron-build: dflat fetch codelists failed" ; failed=1 ; }
 
-if [ "$GITCRON" == "PUSH" ]; then
-bin/fetch
-bin/addcommit auto json fetch in nightly cron
-bin/pull
-bin/push
-fi
+if [ $failed -eq 0 ] ; then
 
 echo
 echo "Rebuilding ctrack with new json"
 echo
 
-bin/build
+# not bin/build, which runs npm install and can change package-lock.json
+if bin/seed && ctrack/build && dflat/build && dportal/build ; then
+	/dportal/box/dportal-stop
+	/dportal/box/dportal-start
+else
+	echo "cron-build: build failed, the site was not restarted"
+	failed=1
+fi
 
-/dportal/box/dportal-stop
-/dportal/box/dportal-start
+else
+	echo "cron-build: nothing rebuilt, the site keeps yesterday's data"
+fi
+
+# Nothing above should change a tracked file. If something did, the checkout
+# no longer matches git and the next deploy may fail, so report it.
+changed=$(git status --porcelain --untracked-files=no)
+if [ -n "$changed" ] ; then
+	echo "cron-build: tracked files changed overnight:"
+	echo "$changed"
+	failed=1
+fi
+
+exit $failed
