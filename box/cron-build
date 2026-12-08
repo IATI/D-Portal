@@ -31,6 +31,13 @@ echo
 if bin/seed && ctrack/build && dflat/build && dportal/build ; then
 	/dportal/box/dportal-stop
 	/dportal/box/dportal-start
+	# dportal-start returns before the server is listening, so wait for it to answer
+	if ! curl --silent --fail --output /dev/null --max-time 10 \
+		--retry 12 --retry-delay 5 --retry-connrefused \
+		"http://localhost:${DSTORE_PORT:-1408}/" ; then
+		echo "cron-build: the site did not answer after restarting"
+		failed=1
+	fi
 else
 	echo "cron-build: build failed, the site was not restarted"
 	failed=1
