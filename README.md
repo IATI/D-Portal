@@ -46,6 +46,43 @@ Features
 - Open source with [The MIT License](http://opensource.org/licenses/MIT).
 
 
+Running it locally
+===================
+
+You need Node 23 or newer. With [nvm](https://github.com/nvm-sh/nvm), `nvm install` installs and switches to the version in `.nvmrc`, the one the servers and CI use.
+
+```bash
+	git clone https://github.com/IATI/D-Portal
+	cd D-Portal
+	nvm install
+	npm install
+	npm test
+```
+
+`npm install` also runs `bin/seed`. The data the live site downloads every night is no longer kept in git: the dataset list, publishers' names and the code lists. `bin/seed` copies starter versions of those files from `dstore/json-seed` and `dflat/json-seed` into place, which is enough to build, test and run the site. `bin/fetch` downloads current versions.
+
+To run the site at http://localhost:1408/, it needs a database with some IATI data in it.
+
+**The database.** Locally this is a SQLite file, `dstore/db/dstore.sqlite`, so there is nothing to install. The live site uses PostgreSQL instead, chosen by setting `DSTORE_PG` (see `dstore/js/argv.js`). The two don't behave quite the same: some `/q` query filters only work on PostgreSQL, and on SQLite they are silently ignored.
+
+Create the database and load the IATI example activity:
+
+```bash
+	mkdir -p dstore/db dstore/cache
+	dstore/dstore init
+	dstore/dstore index
+	dstore/dstore analyze
+	dstore/dstore import $PWD/test/fixtures/activity-standard-example-annotated.xml
+```
+
+Then start the server:
+```bash
+	./start
+```
+
+`./start` rebuilds the site as you edit it. Create the database before starting the server, or restart the server afterwards.
+
+
 Directory Structure
 ===================
 
