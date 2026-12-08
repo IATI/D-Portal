@@ -1,5 +1,9 @@
 #fetch all json data from google docs and remote sites
 cd `dirname $0`
 cd ..
-dstore/dstore fetch
-dflat/dflat fetch
+# run both fetches even if one fails (each leaves its files unchanged on
+# failure), then exit non-zero if either failed
+failed=0
+dstore/dstore fetch          || failed=1
+dflat/dflat fetch            || failed=1
+exit $failed
