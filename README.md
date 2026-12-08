@@ -14,36 +14,34 @@ Support | https://iatistandard.org/en/guidance/get-support/
 Issues
 ===================
 Please be aware that we use Github Issues for **discussion** and not every issue represents a bug.  
-If you have any questions about d-portal, please raise an [*issue*](https://github.com/devinit/D-Portal/issues/new). We very much welcome comments and feedback!
+If you have any questions about d-portal, please raise an [*issue*](https://github.com/IATI/D-Portal/issues/new). We very much welcome comments and feedback!
 
 
-![d-portal logo](https://raw.githubusercontent.com/devinit/D-Portal/master/ctrack/art/dp_git_logo.460.png)
+![d-portal logo](https://raw.githubusercontent.com/IATI/D-Portal/master/ctrack/art/dp_git_logo.460.png)
  
 Search IATI data on development and humanitarian activities on specific events or themes more easily on d-portal.
 
-Visit the site at http://d-portal.org/
-
-**We are currently in BETA. While d-portal is publicly available, it is not considered finished. You may experience bugs and missing features, but that is why we need your feedback and support.**
+Visit the site at https://d-portal.iatistandard.org/
 
 
 Features
 ===================
 
 - Explore IATI data for both countries and publishers.
-- **Updates everyday GMT +0 with new data from the IATI Registry.**
-- [DStore](https://github.com/devinit/D-Portal/tree/master/dstore) is an
+- **Updates every night (UTC) with the latest data published to IATI.**
+- [DStore](https://github.com/IATI/D-Portal/tree/master/dstore) is an
  optimized nodejs + PostgreSQL + SQLite database for use in real time queries.
-- [Q](https://github.com/devinit/D-Portal/blob/master/documents/dstore_q.md) allows queries via simple but complex filters.
-- [SAVi](https://github.com/devinit/D-Portal/blob/master/documents/savi.md) xml simplifies IATI xml to aid legibility for casual users.
-- [Localization](https://github.com/devinit/D-Portal/blob/master/documents/translations.md) ready means adding translations of different languages a breeze.
-- [Themeing](https://github.com/devinit/D-Portal/blob/master/documents/customisation.md) options for customised versions of d-portal.
-- [Chart.js](https://github.com/devinit/D-Portal/blob/master/documents/customisation.md#chartjs) for fully customisable graphs.
-- [Generator](https://github.com/devinit/D-Portal/blob/master/documents/ctrack_generator.md) allows easy embedding of IATI content in blog posts and websites.
-- [Dash](https://github.com/devinit/D-Portal/blob/master/documents/dash.md) explores the *gaps*, highlights quality of data being published and displayed on d-portal.org
-- Easily create [news posts](https://github.com/devinit/D-Portal/blob/master/documents/dstore_blog.md) using Markdown.
-- [Install](https://github.com/devinit/D-Portal/blob/master/documents/ctrack_localtest.md) your own d-portal.
-- [Sitemap](https://github.com/devinit/D-Portal/blob/master/documents/sitemap.md) of the site.
-- Open source with [The MIT License](http://opensource.org/licenses/MIT).
+- [Q](https://github.com/IATI/D-Portal/blob/master/documents/dstore_q.md) allows queries via simple but complex filters.
+- [SAVi](https://github.com/IATI/D-Portal/blob/master/documents/savi.md) xml simplifies IATI xml to aid legibility for casual users.
+- [Localization](https://github.com/IATI/D-Portal/blob/master/documents/translations.md) ready means adding translations of different languages a breeze.
+- [Themeing](https://github.com/IATI/D-Portal/blob/master/documents/customisation.md) options for customised versions of d-portal.
+- [Charts](https://github.com/IATI/D-Portal/blob/master/documents/customisation.md#chartjs) of the top sectors, donors and countries, which can be customised.
+- [Generator](https://github.com/IATI/D-Portal/blob/master/documents/ctrack_generator.md) allows easy embedding of IATI content in blog posts and websites.
+- [Dash](https://github.com/IATI/D-Portal/blob/master/documents/dash.md) explores the *gaps*, highlights quality of data being published and displayed on d-portal.org
+- Easily create [news posts](https://github.com/IATI/D-Portal/blob/master/documents/dstore_blog.md) using Markdown.
+- [Run](#running-it-locally) your own d-portal.
+- [Sitemap](https://github.com/IATI/D-Portal/blob/master/documents/sitemap.md) of the site.
+- Open source with [The MIT License](https://opensource.org/licenses/MIT).
 
 
 Running it locally
@@ -86,34 +84,34 @@ Then start the server:
 Directory Structure
 ===================
 
-[/dstore](https://github.com/devinit/D-Portal/tree/master/dstore) contains server side javascript for xml manipulation and 
+[/dstore](https://github.com/IATI/D-Portal/tree/master/dstore) contains server side javascript for xml manipulation and 
 parsing of iati data.  See the README in that directory for more information. This is needed to run the Q queries on your own host.
 
-[/dstore/csv](https://github.com/devinit/D-Portal/tree/master/dstore/csv) contains public spreadsheets (csv) including CRS data that is manually provided and updated yearly. See the README in that directory for more information.
+[/dstore/csv](https://github.com/IATI/D-Portal/tree/master/dstore/csv) contains public spreadsheets (csv) kept by hand, including OECD CRS figures that were last updated in 2021 and cover 2019. See the README in that directory for more information.
 
-[/ctrack](https://github.com/devinit/D-Portal/tree/master/ctrack) contains client side javascript and css for displaying information direct from the datastore in browser. See the README in that directory for more information. This is needed to build and deploy a customized d-portal browser tool.
+[/dflat](https://github.com/IATI/D-Portal/tree/master/dflat) converts IATI xml to and from json and csv, and contains SAVi. It is shared by dstore and ctrack.
 
-[/dportal](https://github.com/devinit/D-Portal/tree/master/dportal) contains javascript that builds the static information and 
-example site you will find deployed at http://d-portal.org/ 
+[/ctrack](https://github.com/IATI/D-Portal/tree/master/ctrack) contains client side javascript and css for displaying information direct from the datastore in browser. See the README in that directory for more information. This is needed to build and deploy a customized d-portal browser tool.
 
-[/bin](https://github.com/devinit/D-Portal/tree/master/bin) contains helper scripts.
+[/dportal](https://github.com/IATI/D-Portal/tree/master/dportal) contains javascript that builds the static information and 
+example site you will find deployed at https://d-portal.org/ 
 
-[/documents](https://github.com/devinit/D-Portal/tree/master/documents) contains some documentation.
+[/bin](https://github.com/IATI/D-Portal/tree/master/bin) contains helper scripts.
+
+[/box](https://github.com/IATI/D-Portal/tree/master/box) contains the live server's set-up, nightly jobs, and start and stop scripts.
+
+[/documents](https://github.com/IATI/D-Portal/tree/master/documents) contains some documentation.
 
 
 Updates
 ===================
 
-d-portal.org is currently being developed and designed so things are constantly changing. Thank you for your patience and understanding.
-
-If you have a suggestion or feedback, or would just like to partake in discussions on d-portal, join in by creating a new issue [here](https://github.com/devinit/D-Portal/issues).
+If you have a suggestion or feedback, or would just like to partake in discussions on d-portal, join in by creating a new issue [here](https://github.com/IATI/D-Portal/issues).
 
 If you are interested in finding out more or part-funding d-portal, please contact support@iatistandard.org
 
 
-Database Logs
+Service Status
 ===================
-
-We are tracking the nightly imports of IATI data being published to d-portal.org [here](https://github.com/xriss/D-Portal-Logs).
 
 Service status on [Uptime Robot](https://stats.uptimerobot.com/8MWyWsgj7).
