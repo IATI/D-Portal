@@ -109497,6 +109497,80 @@
   "title": "cap-a-org",
   "type": "dataset"
  },
+ "cap-sa-organisation-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": "organisation"
+   },
+   {
+    "key": "iati_version",
+    "value": "2.03"
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "deb72862-3093-465c-9c99-73cc1f9e9e5b",
+  "license_id": "other",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "cap-sa-organisation-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2025-12-01T11:48:00+00:00",
+   "description": "",
+   "id": "9f131a13-4ecf-4741-9e80-e78ab9505404",
+   "image_url": null,
+   "is_organization": true,
+   "name": "cap-sa",
+   "state": "active",
+   "title": "Centre for the AIDS Program of Research in South Africa NPC",
+   "type": "organization"
+  },
+  "owner_org": "9f131a13-4ecf-4741-9e80-e78ab9505404",
+  "private": false,
+  "publisher_country": "ZA",
+  "publisher_iati_id": "ZA-CIP-2002-024027-08",
+  "publisher_organization_type": "80",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/organizationXmlFiles/cap-sa-organisation.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "cap-sa-organisation-publisher",
+  "type": "dataset"
+ },
  "capabui-activities": {
   "author": null,
   "author_email": null,
@@ -110557,7 +110631,7 @@
     "position": 0,
     "resource_type": null,
     "state": "active",
-    "url": "https://iatidata.blob.core.windows.net/iati-xml/Activities-e12dda58-3d4f-434f-8276-1ae466729717-2026-Nov.xml",
+    "url": "https://iatidata.blob.core.windows.net/iati-xml/Activities-20d788b9-be23-438a-a394-e70fd0c23acc-2026-Dec.xml",
     "url_type": null
    }
   ],
@@ -158370,7 +158444,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 159
+    "value": 174
    },
    {
     "key": "country",
@@ -317766,7 +317840,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1176
+    "value": 1199
    },
    {
     "key": "country",
@@ -317844,7 +317918,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1108
+    "value": 1207
    },
    {
     "key": "country",
@@ -317922,7 +317996,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1830
+    "value": 1797
    },
    {
     "key": "country",
@@ -318000,7 +318074,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 809
+    "value": 653
    },
    {
     "key": "country",
@@ -318078,7 +318152,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1037
+    "value": 1039
    },
    {
     "key": "country",
@@ -318156,7 +318230,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2957
+    "value": 3022
    },
    {
     "key": "country",
@@ -386836,7 +386910,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 104
+    "value": 109
    },
    {
     "key": "country",
@@ -387382,7 +387456,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 37
+    "value": 39
    },
    {
     "key": "country",
@@ -387538,7 +387612,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 15
+    "value": 16
    },
    {
     "key": "country",
@@ -388006,7 +388080,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 42
+    "value": 43
    },
    {
     "key": "country",
@@ -388240,7 +388314,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 43
+    "value": 44
    },
    {
     "key": "country",
@@ -388552,7 +388626,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 19
+    "value": 20
    },
    {
     "key": "country",
@@ -388786,7 +388860,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 132
+    "value": 133
    },
    {
     "key": "country",
@@ -388864,7 +388938,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 33
+    "value": 36
    },
    {
     "key": "country",
@@ -388942,7 +389016,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 36
+    "value": 37
    },
    {
     "key": "country",
@@ -389098,7 +389172,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 101
+    "value": 105
    },
    {
     "key": "country",
@@ -389644,7 +389718,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 356
+    "value": 372
    },
    {
     "key": "country",
@@ -389722,7 +389796,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 7
+    "value": 8
    },
    {
     "key": "country",
@@ -390034,7 +390108,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 28
+    "value": 29
    },
    {
     "key": "country",
@@ -390268,7 +390342,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 63
+    "value": 65
    },
    {
     "key": "country",
@@ -390346,7 +390420,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 65
+    "value": 68
    },
    {
     "key": "country",
@@ -390424,7 +390498,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 37
+    "value": 38
    },
    {
     "key": "country",
@@ -390502,7 +390576,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 308
+    "value": 306
    },
    {
     "key": "country",
@@ -390580,7 +390654,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 143
+    "value": 144
    },
    {
     "key": "country",
@@ -391204,7 +391278,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 144
+    "value": 147
    },
    {
     "key": "country",
@@ -391672,7 +391746,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 53
+    "value": 54
    },
    {
     "key": "country",
@@ -392374,7 +392448,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 22
+    "value": 24
    },
    {
     "key": "country",
@@ -392452,7 +392526,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 29
+    "value": 30
    },
    {
     "key": "country",
@@ -392842,7 +392916,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 566
+    "value": 582
    },
    {
     "key": "country",
@@ -392920,7 +392994,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 23
+    "value": 25
    },
    {
     "key": "country",
@@ -393076,7 +393150,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 68
+    "value": 69
    },
    {
     "key": "country",
@@ -393154,7 +393228,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 382
+    "value": 385
    },
    {
     "key": "country",
@@ -393466,7 +393540,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 50
+    "value": 51
    },
    {
     "key": "country",
@@ -393856,7 +393930,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 7
+    "value": 8
    },
    {
     "key": "country",
@@ -394090,7 +394164,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 408
+    "value": 410
    },
    {
     "key": "country",
@@ -394168,7 +394242,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 20
+    "value": 21
    },
    {
     "key": "country",
@@ -394324,7 +394398,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 20
+    "value": 21
    },
    {
     "key": "country",
@@ -394792,7 +394866,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 19
+    "value": 21
    },
    {
     "key": "country",
@@ -395104,7 +395178,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 205
+    "value": 208
    },
    {
     "key": "country",
@@ -395338,7 +395412,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 140
+    "value": 150
    },
    {
     "key": "country",
@@ -395880,7 +395954,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 86
+    "value": 88
    },
    {
     "key": "country",
@@ -396036,7 +396110,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 90
+    "value": 91
    },
    {
     "key": "country",
@@ -396114,7 +396188,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 104
+    "value": 105
    },
    {
     "key": "country",
@@ -396192,7 +396266,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 36
+    "value": 37
    },
    {
     "key": "country",
@@ -396968,7 +397042,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 9
+    "value": 11
    },
    {
     "key": "country",
@@ -397198,7 +397272,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 52
+    "value": 54
    },
    {
     "key": "country",
@@ -397666,7 +397740,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 11
+    "value": 10
    },
    {
     "key": "country",
@@ -397744,7 +397818,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 56
+    "value": 57
    },
    {
     "key": "country",
@@ -397822,7 +397896,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 37
+    "value": 38
    },
    {
     "key": "country",
@@ -398056,7 +398130,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 292
+    "value": 300
    },
    {
     "key": "country",
@@ -398290,7 +398364,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 109
+    "value": 112
    },
    {
     "key": "country",
@@ -398368,7 +398442,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 38
+    "value": 39
    },
    {
     "key": "country",
@@ -398524,7 +398598,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 42
+    "value": 45
    },
    {
     "key": "country",
@@ -438002,7 +438076,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 35
+    "value": 34
    },
    {
     "key": "country",
@@ -438080,7 +438154,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 23
+    "value": 21
    },
    {
     "key": "country",
@@ -438392,7 +438466,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 140
+    "value": 136
    },
    {
     "key": "country",
@@ -438470,7 +438544,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 42
+    "value": 39
    },
    {
     "key": "country",
@@ -439328,7 +439402,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 35
+    "value": 31
    },
    {
     "key": "country",
@@ -439711,6 +439785,84 @@
   "title": "ksrelief291-cu",
   "type": "dataset"
  },
+ "ksrelief291-cy": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "activity_count",
+    "value": 1
+   },
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": "activity"
+   },
+   {
+    "key": "iati_version",
+    "value": "2.03"
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "93049e8b-bd53-41b3-8e82-241a2281d2b3",
+  "license_id": "cc-by",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "ksrelief291-cy",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2025-12-01T11:38:00+00:00",
+   "description": "",
+   "id": "06c0e21d-1f67-48d4-8d50-8078a4e2d2bc",
+   "image_url": null,
+   "is_organization": true,
+   "name": "ksrelief291",
+   "state": "active",
+   "title": "King Salman Humanitarian Aid and Relief Centre",
+   "type": "organization"
+  },
+  "owner_org": "06c0e21d-1f67-48d4-8d50-8078a4e2d2bc",
+  "private": false,
+  "publisher_country": "SA",
+  "publisher_iati_id": "XM-OCHA-HPC6770",
+  "publisher_organization_type": "10",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://aidstream.s3.us-west-2.amazonaws.com/xml/ksrelief291-cy.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "ksrelief291-cy",
+  "type": "dataset"
+ },
  "ksrelief291-dj": {
   "author": null,
   "author_email": null,
@@ -439718,7 +439870,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 80
+    "value": 72
    },
    {
     "key": "country",
@@ -439952,7 +440104,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 11
+    "value": 10
    },
    {
     "key": "country",
@@ -440030,7 +440182,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 9
+    "value": 8
    },
    {
     "key": "country",
@@ -440186,7 +440338,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 27
+    "value": 24
    },
    {
     "key": "country",
@@ -440255,6 +440407,84 @@
   ],
   "state": "active",
   "title": "ksrelief291-et",
+  "type": "dataset"
+ },
+ "ksrelief291-fi": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "activity_count",
+    "value": 1
+   },
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": "activity"
+   },
+   {
+    "key": "iati_version",
+    "value": "2.03"
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "62cefc8a-5a6e-4cbd-aa5e-46b9e55e9fa8",
+  "license_id": "cc-by",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "ksrelief291-fi",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2025-12-01T11:38:00+00:00",
+   "description": "",
+   "id": "06c0e21d-1f67-48d4-8d50-8078a4e2d2bc",
+   "image_url": null,
+   "is_organization": true,
+   "name": "ksrelief291",
+   "state": "active",
+   "title": "King Salman Humanitarian Aid and Relief Centre",
+   "type": "organization"
+  },
+  "owner_org": "06c0e21d-1f67-48d4-8d50-8078a4e2d2bc",
+  "private": false,
+  "publisher_country": "SA",
+  "publisher_iati_id": "XM-OCHA-HPC6770",
+  "publisher_organization_type": "10",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://aidstream.s3.us-west-2.amazonaws.com/xml/ksrelief291-fi.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "ksrelief291-fi",
   "type": "dataset"
  },
  "ksrelief291-fj": {
@@ -440342,7 +440572,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 7
+    "value": 5
    },
    {
     "key": "country",
@@ -440420,7 +440650,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2
+    "value": 1
    },
    {
     "key": "country",
@@ -440576,7 +440806,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 24
+    "value": 23
    },
    {
     "key": "country",
@@ -440654,7 +440884,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 16
+    "value": 15
    },
    {
     "key": "country",
@@ -440966,7 +441196,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 8
+    "value": 7
    },
    {
     "key": "country",
@@ -441122,7 +441352,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 44
+    "value": 40
    },
    {
     "key": "country",
@@ -441278,7 +441508,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 13
+    "value": 11
    },
    {
     "key": "country",
@@ -441512,7 +441742,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 138
+    "value": 129
    },
    {
     "key": "country",
@@ -441668,7 +441898,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 19
+    "value": 18
    },
    {
     "key": "country",
@@ -441902,7 +442132,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 15
+    "value": 14
    },
    {
     "key": "country",
@@ -441971,6 +442201,84 @@
   ],
   "state": "active",
   "title": "ksrelief291-km",
+  "type": "dataset"
+ },
+ "ksrelief291-kr": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "activity_count",
+    "value": 1
+   },
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": "activity"
+   },
+   {
+    "key": "iati_version",
+    "value": "2.03"
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "7419d082-8614-4bbc-8e43-1ffee6b34011",
+  "license_id": "cc-by",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "ksrelief291-kr",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2025-12-01T11:38:00+00:00",
+   "description": "",
+   "id": "06c0e21d-1f67-48d4-8d50-8078a4e2d2bc",
+   "image_url": null,
+   "is_organization": true,
+   "name": "ksrelief291",
+   "state": "active",
+   "title": "King Salman Humanitarian Aid and Relief Centre",
+   "type": "organization"
+  },
+  "owner_org": "06c0e21d-1f67-48d4-8d50-8078a4e2d2bc",
+  "private": false,
+  "publisher_country": "SA",
+  "publisher_iati_id": "XM-OCHA-HPC6770",
+  "publisher_organization_type": "10",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://aidstream.s3.us-west-2.amazonaws.com/xml/ksrelief291-kr.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "ksrelief291-kr",
   "type": "dataset"
  },
  "ksrelief291-kz": {
@@ -442058,7 +442366,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 113
+    "value": 108
    },
    {
     "key": "country",
@@ -442136,7 +442444,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 23
+    "value": 22
    },
    {
     "key": "country",
@@ -442370,7 +442678,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 21
+    "value": 17
    },
    {
     "key": "country",
@@ -442682,7 +442990,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 33
+    "value": 32
    },
    {
     "key": "country",
@@ -442760,7 +443068,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 7
+    "value": 6
    },
    {
     "key": "country",
@@ -442838,7 +443146,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 46
+    "value": 41
    },
    {
     "key": "country",
@@ -442994,7 +443302,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 12
+    "value": 11
    },
    {
     "key": "country",
@@ -443384,7 +443692,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 42
+    "value": 36
    },
    {
     "key": "country",
@@ -443462,7 +443770,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 189
+    "value": 185
    },
    {
     "key": "country",
@@ -443611,6 +443919,84 @@
   "title": "ksrelief291-ni",
   "type": "dataset"
  },
+ "ksrelief291-nl": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "activity_count",
+    "value": 1
+   },
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": "activity"
+   },
+   {
+    "key": "iati_version",
+    "value": "2.03"
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "1f0fd975-0723-4d50-88fa-b0b099b213d3",
+  "license_id": "cc-by",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "ksrelief291-nl",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2025-12-01T11:38:00+00:00",
+   "description": "",
+   "id": "06c0e21d-1f67-48d4-8d50-8078a4e2d2bc",
+   "image_url": null,
+   "is_organization": true,
+   "name": "ksrelief291",
+   "state": "active",
+   "title": "King Salman Humanitarian Aid and Relief Centre",
+   "type": "organization"
+  },
+  "owner_org": "06c0e21d-1f67-48d4-8d50-8078a4e2d2bc",
+  "private": false,
+  "publisher_country": "SA",
+  "publisher_iati_id": "XM-OCHA-HPC6770",
+  "publisher_organization_type": "10",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://aidstream.s3.us-west-2.amazonaws.com/xml/ksrelief291-nl.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "ksrelief291-nl",
+  "type": "dataset"
+ },
  "ksrelief291-np": {
   "author": null,
   "author_email": null,
@@ -443618,7 +444004,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2
+    "value": 1
    },
    {
     "key": "country",
@@ -444000,7 +444386,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 241
+    "value": 237
    },
    {
     "key": "country",
@@ -444078,7 +444464,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 16
+    "value": 15
    },
    {
     "key": "country",
@@ -444156,7 +444542,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 58
+    "value": 51
    },
    {
     "key": "country",
@@ -444468,7 +444854,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 295
+    "value": 283
    },
    {
     "key": "country",
@@ -444624,7 +445010,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 9
+    "value": 8
    },
    {
     "key": "country",
@@ -444702,7 +445088,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 34
+    "value": 33
    },
    {
     "key": "country",
@@ -444780,7 +445166,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 135
+    "value": 122
    },
    {
     "key": "country",
@@ -444858,7 +445244,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 14
+    "value": 13
    },
    {
     "key": "country",
@@ -445092,7 +445478,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 259
+    "value": 241
    },
    {
     "key": "country",
@@ -445170,7 +445556,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 64
+    "value": 63
    },
    {
     "key": "country",
@@ -445404,7 +445790,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 36
+    "value": 31
    },
    {
     "key": "country",
@@ -445560,7 +445946,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 10
+    "value": 9
    },
    {
     "key": "country",
@@ -445716,7 +446102,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 45
+    "value": 43
    },
    {
     "key": "country",
@@ -446028,7 +446414,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 9
+    "value": 8
    },
    {
     "key": "country",
@@ -446574,7 +446960,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1138
+    "value": 1016
    },
    {
     "key": "country",
@@ -446730,7 +447116,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 10
+    "value": 8
    },
    {
     "key": "country",
@@ -469041,6 +469427,80 @@
   ],
   "state": "active",
   "title": "maec-zw",
+  "type": "dataset"
+ },
+ "maf-organisation-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": "organisation"
+   },
+   {
+    "key": "iati_version",
+    "value": "2.03"
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "48073721-a05d-491b-a7c2-f0955debc2ab",
+  "license_id": "cc-by",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "maf-organisation-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2026-12-02T02:16:00+00:00",
+   "description": "",
+   "id": "ce82c2f7-ef95-4223-89db-5c8536b9846a",
+   "image_url": null,
+   "is_organization": true,
+   "name": "maf",
+   "state": "active",
+   "title": "MAF International",
+   "type": "organization"
+  },
+  "owner_org": "ce82c2f7-ef95-4223-89db-5c8536b9846a",
+  "private": false,
+  "publisher_country": "GB",
+  "publisher_iati_id": "GB-COH-03144199",
+  "publisher_organization_type": "21",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/organizationXmlFiles/maf-organisation.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "maf-organisation-publisher",
   "type": "dataset"
  },
  "mag-activities": {
@@ -517666,7 +518126,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1652
+    "value": 1653
    },
    {
     "key": "country",
@@ -558991,84 +559451,6 @@
   "title": "phfi-organisation-publisher",
   "type": "dataset"
  },
- "phi-activity-publisher": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 1
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "881e574c-6fe3-46da-8aca-a540b731a061",
-  "license_id": "",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "phi-activity-publisher",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2026-03-09T08:48:00+00:00",
-   "description": "",
-   "id": "1e9e6abd-1d30-7a05-bd0c-69ae89d3c39a",
-   "image_url": null,
-   "is_organization": true,
-   "name": "phi",
-   "state": "active",
-   "title": "Pediatric Health Initiative",
-   "type": "organization"
-  },
-  "owner_org": "1e9e6abd-1d30-7a05-bd0c-69ae89d3c39a",
-  "private": false,
-  "publisher_country": "SE",
-  "publisher_iati_id": "SE-ON-802521-8119",
-  "publisher_organization_type": "22",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://iatipublisher-prod.s3.amazonaws.com/xml/mergedActivityXml/phi-activities.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "phi-activity-publisher",
-  "type": "dataset"
- },
  "phi-organisation-publisher": {
   "author": null,
   "author_email": null,
@@ -586108,7 +586490,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2941
+    "value": 2945
    },
    {
     "key": "country",
@@ -588622,7 +589004,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 171
+    "value": 148
    },
    {
     "key": "country",
@@ -588848,7 +589230,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 474
+    "value": 508
    },
    {
     "key": "country",
@@ -603346,7 +603728,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1308
+    "value": 1275
    },
    {
     "key": "country",
@@ -603424,7 +603806,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1388
+    "value": 1421
    },
    {
     "key": "country",
@@ -603580,7 +603962,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1055
+    "value": 1180
    },
    {
     "key": "country",
@@ -603658,7 +604040,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1158
+    "value": 1229
    },
    {
     "key": "country",
@@ -603814,7 +604196,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1459
+    "value": 1558
    },
    {
     "key": "country",
@@ -603892,7 +604274,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1845
+    "value": 1782
    },
    {
     "key": "country",
@@ -604048,7 +604430,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1875
+    "value": 1641
    },
    {
     "key": "country",
@@ -604126,7 +604508,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2536
+    "value": 2537
    },
    {
     "key": "country",
@@ -604360,7 +604742,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2502
+    "value": 2598
    },
    {
     "key": "country",
@@ -604438,7 +604820,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2556
+    "value": 2674
    },
    {
     "key": "country",
@@ -604516,7 +604898,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2598
+    "value": 2406
    },
    {
     "key": "country",
@@ -604594,7 +604976,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 710
+    "value": 692
    },
    {
     "key": "country",
@@ -643032,7 +643414,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 8
+    "value": 464
    },
    {
     "key": "country",
