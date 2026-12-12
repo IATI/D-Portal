@@ -109571,6 +109571,80 @@
   "title": "cap-a-org",
   "type": "dataset"
  },
+ "cap-sa-activity-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": null
+   },
+   {
+    "key": "iati_version",
+    "value": null
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "95ddd348-beb5-4992-82e5-c57b14c0c04e",
+  "license_id": "other",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "cap-sa-activity-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2025-12-01T11:48:00+00:00",
+   "description": "",
+   "id": "9f131a13-4ecf-4741-9e80-e78ab9505404",
+   "image_url": null,
+   "is_organization": true,
+   "name": "cap-sa",
+   "state": "active",
+   "title": "Centre for the AIDS Program of Research in South Africa NPC",
+   "type": "organization"
+  },
+  "owner_org": "9f131a13-4ecf-4741-9e80-e78ab9505404",
+  "private": false,
+  "publisher_country": "ZA",
+  "publisher_iati_id": "ZA-CIP-2002-024027-08",
+  "publisher_organization_type": "80",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/xml/mergedActivityXml/cap-sa-activities.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "cap-sa-activity-publisher",
+  "type": "dataset"
+ },
  "cap-sa-organisation-publisher": {
   "author": null,
   "author_email": null,
@@ -116204,7 +116278,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1827
+    "value": 1829
    },
    {
     "key": "country",
@@ -128438,7 +128512,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 3395
+    "value": 3394
    },
    {
     "key": "country",
@@ -237410,7 +237484,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2879
+    "value": 2368
    },
    {
     "key": "country",
@@ -317836,7 +317910,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1212
+    "value": 1244
    },
    {
     "key": "country",
@@ -317914,7 +317988,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1208
+    "value": 1257
    },
    {
     "key": "country",
@@ -318070,7 +318144,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 630
+    "value": 548
    },
    {
     "key": "country",
@@ -318148,7 +318222,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1095
+    "value": 1135
    },
    {
     "key": "country",
@@ -318226,7 +318300,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 3022
+    "value": 3024
    },
    {
     "key": "country",
@@ -347962,7 +348036,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 3146
+    "value": 3202
    },
    {
     "key": "country",
@@ -375229,16 +375303,20 @@
   "creator_user_id": null,
   "extras": [
    {
+    "key": "activity_count",
+    "value": 2
+   },
+   {
     "key": "country",
     "value": null
    },
    {
     "key": "filetype",
-    "value": null
+    "value": "activity"
    },
    {
     "key": "iati_version",
-    "value": null
+    "value": "2.03"
    },
    {
     "key": "language",
@@ -385661,20 +385739,16 @@
   "creator_user_id": null,
   "extras": [
    {
-    "key": "activity_count",
-    "value": 12
-   },
-   {
     "key": "country",
     "value": null
    },
    {
     "key": "filetype",
-    "value": "activity"
+    "value": null
    },
    {
     "key": "iati_version",
-    "value": "2.03"
+    "value": null
    },
    {
     "key": "language",
@@ -413367,6 +413441,84 @@
   "title": "impact_initiatives-organisation",
   "type": "dataset"
  },
+ "imperial-activity-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "activity_count",
+    "value": 17
+   },
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": "activity"
+   },
+   {
+    "key": "iati_version",
+    "value": "2.03"
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "4fded820-2d28-b220-2b48-695e5246adb6",
+  "license_id": "cc-by",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "imperial-activity-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2025-12-01T11:36:00+00:00",
+   "description": "",
+   "id": "d8874aa4-d234-4249-adee-0d8a446823ec",
+   "image_url": null,
+   "is_organization": true,
+   "name": "imperial",
+   "state": "active",
+   "title": "Imperial College of Science, Technology and Medicine",
+   "type": "organization"
+  },
+  "owner_org": "d8874aa4-d234-4249-adee-0d8a446823ec",
+  "private": false,
+  "publisher_country": "GB",
+  "publisher_iati_id": "GB-COH-04465125",
+  "publisher_organization_type": "80",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/xml/mergedActivityXml/imperial-activities.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "imperial-activity-publisher",
+  "type": "dataset"
+ },
  "imperial-organisation-publisher": {
   "author": null,
   "author_email": null,
@@ -430431,84 +430583,6 @@
   ],
   "state": "active",
   "title": "jocc_uk-org",
-  "type": "dataset"
- },
- "jordens_vanner-activity-publisher": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 1
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "95788e54-042a-25e8-0dea-69ce664eaf98",
-  "license_id": "other-pd",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "jordens_vanner-activity-publisher",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2026-02-09T12:17:00+00:00",
-   "description": "",
-   "id": "11750055-78f4-b203-e9ff-6989d0f44258",
-   "image_url": null,
-   "is_organization": true,
-   "name": "jordens_vanner",
-   "state": "active",
-   "title": "Jordens Vänner / Friends of the Earth Sweden",
-   "type": "organization"
-  },
-  "owner_org": "11750055-78f4-b203-e9ff-6989d0f44258",
-  "private": false,
-  "publisher_country": "SE",
-  "publisher_iati_id": "SE-ON-855100-9882",
-  "publisher_organization_type": "22",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://iatipublisher-prod.s3.amazonaws.com/xml/mergedActivityXml/jordens_vanner-activities.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "jordens_vanner-activity-publisher",
   "type": "dataset"
  },
  "jordens_vanner-organisation-publisher": {
@@ -448640,7 +448714,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1
+    "value": 2
    },
    {
     "key": "country",
@@ -451746,7 +451820,7 @@
   "private": false,
   "publisher_country": "GT",
   "publisher_iati_id": "GT-NIT-3534423-7",
-  "publisher_organization_type": "80",
+  "publisher_organization_type": "72",
   "publisher_source_type": "",
   "resources": [
    {
@@ -487719,6 +487793,80 @@
   "title": "mamta_himc-org",
   "type": "dataset"
  },
+ "man-activity-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": null
+   },
+   {
+    "key": "iati_version",
+    "value": null
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "a496b043-c5a0-4df9-91e8-4446e05e28bb",
+  "license_id": "",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "man-activity-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2026-11-05T16:47:00+00:00",
+   "description": "",
+   "id": "998a0099-7728-84e0-0cc8-6aecb32a8702",
+   "image_url": null,
+   "is_organization": true,
+   "name": "man",
+   "state": "active",
+   "title": "Män för Jämställdhet",
+   "type": "organization"
+  },
+  "owner_org": "998a0099-7728-84e0-0cc8-6aecb32a8702",
+  "private": false,
+  "publisher_country": "SE",
+  "publisher_iati_id": "SE-ON-802407-2160",
+  "publisher_organization_type": "22",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/xml/mergedActivityXml/man-activities.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "man-activity-publisher",
+  "type": "dataset"
+ },
  "man-organisation-publisher": {
   "author": null,
   "author_email": null,
@@ -502155,20 +502303,16 @@
   "creator_user_id": null,
   "extras": [
    {
-    "key": "activity_count",
-    "value": 994
-   },
-   {
     "key": "country",
     "value": null
    },
    {
     "key": "filetype",
-    "value": "activity"
+    "value": null
    },
    {
     "key": "iati_version",
-    "value": "2.03"
+    "value": null
    },
    {
     "key": "language",
@@ -502233,20 +502377,16 @@
   "creator_user_id": null,
   "extras": [
    {
-    "key": "activity_count",
-    "value": 1238
-   },
-   {
     "key": "country",
     "value": null
    },
    {
     "key": "filetype",
-    "value": "activity"
+    "value": null
    },
    {
     "key": "iati_version",
-    "value": "2.03"
+    "value": null
    },
    {
     "key": "language",
@@ -502311,20 +502451,16 @@
   "creator_user_id": null,
   "extras": [
    {
-    "key": "activity_count",
-    "value": 1218
-   },
-   {
     "key": "country",
     "value": null
    },
    {
     "key": "filetype",
-    "value": "activity"
+    "value": null
    },
    {
     "key": "iati_version",
-    "value": "2.03"
+    "value": null
    },
    {
     "key": "language",
@@ -502468,7 +502604,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 896
+    "value": 897
    },
    {
     "key": "country",
@@ -502624,7 +502760,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 352
+    "value": 471
    },
    {
     "key": "country",
@@ -532702,7 +532838,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 478
+    "value": 479
    },
    {
     "key": "country",
@@ -603322,7 +603458,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1124
+    "value": 1126
    },
    {
     "key": "country",
@@ -603478,7 +603614,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1390
+    "value": 1384
    },
    {
     "key": "country",
@@ -603556,7 +603692,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 698
+    "value": 706
    },
    {
     "key": "country",
@@ -603634,7 +603770,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1036
+    "value": 1017
    },
    {
     "key": "country",
@@ -603712,7 +603848,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1096
+    "value": 1542
    },
    {
     "key": "country",
@@ -603790,7 +603926,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1320
+    "value": 956
    },
    {
     "key": "country",
@@ -603868,7 +604004,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1753
+    "value": 1575
    },
    {
     "key": "country",
@@ -603946,7 +604082,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1827
+    "value": 1851
    },
    {
     "key": "country",
@@ -604024,7 +604160,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1845
+    "value": 1815
    },
    {
     "key": "country",
@@ -604102,7 +604238,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1707
+    "value": 1779
    },
    {
     "key": "country",
@@ -604180,7 +604316,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2443
+    "value": 2494
    },
    {
     "key": "country",
@@ -604258,7 +604394,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2700
+    "value": 2674
    },
    {
     "key": "country",
@@ -604336,7 +604472,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2700
+    "value": 2598
    },
    {
     "key": "country",
@@ -604414,7 +604550,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2652
+    "value": 2528
    },
    {
     "key": "country",
@@ -604492,7 +604628,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2550
+    "value": 2556
    },
    {
     "key": "country",
@@ -604570,7 +604706,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2620
+    "value": 2700
    },
    {
     "key": "country",
@@ -604648,7 +604784,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 626
+    "value": 830
    },
    {
     "key": "country",
@@ -609933,6 +610069,80 @@
   ],
   "state": "active",
   "title": "skn-org",
+  "type": "dataset"
+ },
+ "skv_72-activity-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": null
+   },
+   {
+    "key": "iati_version",
+    "value": null
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "73eae257-e055-4bc2-8da5-354ba3ec1739",
+  "license_id": "",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "skv_72-activity-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2026-09-29T13:35:00+00:00",
+   "description": "",
+   "id": "9ec8944d-d125-bfee-55ee-6abbbea5cee3",
+   "image_url": null,
+   "is_organization": true,
+   "name": "skv_72",
+   "state": "active",
+   "title": "Skatteverket",
+   "type": "organization"
+  },
+  "owner_org": "9ec8944d-d125-bfee-55ee-6abbbea5cee3",
+  "private": false,
+  "publisher_country": "SE",
+  "publisher_iati_id": "SE-ON-202100‑5448",
+  "publisher_organization_type": "15",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/xml/mergedActivityXml/skv_72-activities.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "skv_72-activity-publisher",
   "type": "dataset"
  },
  "skv_72-organisation-publisher": {
@@ -637585,6 +637795,80 @@
   ],
   "state": "active",
   "title": "su-impala-organisation",
+  "type": "dataset"
+ },
+ "sudanese-youth-network-syn": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": null
+   },
+   {
+    "key": "iati_version",
+    "value": null
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "9bbc6fa2-79ec-4fbf-bffd-5c58e9446aa8",
+  "license_id": "odc-pddl",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "sudanese-youth-network-syn",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2026-12-05T21:23:00+00:00",
+   "description": "",
+   "id": "e415b4fb-b3c2-4e02-a3d5-a87d70cf8506",
+   "image_url": null,
+   "is_organization": true,
+   "name": "sudanese-youth-network",
+   "state": "active",
+   "title": "Sudanese Youth Network for Ending the War and Establishing a Democratic Civil Transformation (SYN)",
+   "type": "organization"
+  },
+  "owner_org": "e415b4fb-b3c2-4e02-a3d5-a87d70cf8506",
+  "private": false,
+  "publisher_country": "SD",
+  "publisher_iati_id": "XI-IATI-SYN",
+  "publisher_organization_type": "23",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://www.facebook.com/SudaneseYN",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "sudanese-youth-network-syn",
   "type": "dataset"
  },
  "summit_alliances-organisation-publisher": {
@@ -690294,7 +690578,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 4
+    "value": 5
    },
    {
     "key": "country",
@@ -749414,7 +749698,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 4
+    "value": 5
    },
    {
     "key": "country",
@@ -839177,12 +839461,86 @@
     "position": 0,
     "resource_type": null,
     "state": "active",
-    "url": "https://files.unhcr.org/en/reporting/unhcr-activities-2026-2.xml",
+    "url": "https://files.unhcr.org/en/reporting/unhcr-activities-2026-reloaded.xml",
     "url_type": null
    }
   ],
   "state": "active",
   "title": "unhcr-2026",
+  "type": "dataset"
+ },
+ "unhcr-2027": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": null
+   },
+   {
+    "key": "iati_version",
+    "value": null
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "32872025-9728-45bb-9a6c-406b473461f6",
+  "license_id": "cc-by",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "unhcr-2027",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2025-12-01T11:45:00+00:00",
+   "description": "",
+   "id": "92255fa3-d04a-4e7b-ace4-39a6ef91acf5",
+   "image_url": null,
+   "is_organization": true,
+   "name": "unhcr",
+   "state": "active",
+   "title": "United Nations High Commissioner for Refugees (UNHCR)",
+   "type": "organization"
+  },
+  "owner_org": "92255fa3-d04a-4e7b-ace4-39a6ef91acf5",
+  "private": false,
+  "publisher_country": "CH",
+  "publisher_iati_id": "XM-DAC-41121",
+  "publisher_organization_type": "40",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://files.unhcr.org/en/reporting/unhcr-activities-2027-reloaded.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "unhcr-2027",
   "type": "dataset"
  },
  "unhcr-org": {
