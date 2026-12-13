@@ -3363,6 +3363,80 @@
   "title": "aahusa-activities",
   "type": "dataset"
  },
+ "aahusa-activity-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": null
+   },
+   {
+    "key": "iati_version",
+    "value": null
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "9d88e933-3d3e-453d-a231-66e5c4190df5",
+  "license_id": "other-open",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "aahusa-activity-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2025-12-01T11:45:00+00:00",
+   "description": "",
+   "id": "dd9b8d0c-99d0-4922-8d1e-35447c0026cc",
+   "image_url": null,
+   "is_organization": true,
+   "name": "aahusa",
+   "state": "active",
+   "title": "Action Against Hunger USA",
+   "type": "organization"
+  },
+  "owner_org": "dd9b8d0c-99d0-4922-8d1e-35447c0026cc",
+  "private": false,
+  "publisher_country": "US",
+  "publisher_iati_id": "US-EIN-13-3327220",
+  "publisher_organization_type": "21",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/xml/mergedActivityXml/aahusa-activities.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "aahusa-activity-publisher",
+  "type": "dataset"
+ },
  "aahusa-organisation-publisher": {
   "author": null,
   "author_email": null,
@@ -109577,16 +109651,20 @@
   "creator_user_id": null,
   "extras": [
    {
+    "key": "activity_count",
+    "value": 1
+   },
+   {
     "key": "country",
     "value": null
    },
    {
     "key": "filetype",
-    "value": null
+    "value": "activity"
    },
    {
     "key": "iati_version",
-    "value": null
+    "value": "2.03"
    },
    {
     "key": "language",
@@ -154330,7 +154408,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 110
+    "value": 111
    },
    {
     "key": "country",
@@ -335895,6 +335973,80 @@
   "title": "gi-toc-activity-publisher",
   "type": "dataset"
  },
+ "gi_sweden-organisation-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": "organisation"
+   },
+   {
+    "key": "iati_version",
+    "value": "2.03"
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "c7a47d8d-f4c5-4c76-874d-2220754ab760",
+  "license_id": "",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "gi_sweden-organisation-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2026-02-24T21:08:00+00:00",
+   "description": "",
+   "id": "cd4a4c10-7c63-a9c9-383b-699e133fb9b6",
+   "image_url": null,
+   "is_organization": true,
+   "name": "gi_sweden",
+   "state": "active",
+   "title": "Global Idé ideell förening",
+   "type": "organization"
+  },
+  "owner_org": "cd4a4c10-7c63-a9c9-383b-699e133fb9b6",
+  "private": false,
+  "publisher_country": "SE",
+  "publisher_iati_id": "SE-ON-802497-5123",
+  "publisher_organization_type": "22",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/organizationXmlFiles/gi_sweden-organisation.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "gi_sweden-organisation-publisher",
+  "type": "dataset"
+ },
  "gichd-activities": {
   "author": null,
   "author_email": null,
@@ -385739,16 +385891,20 @@
   "creator_user_id": null,
   "extras": [
    {
+    "key": "activity_count",
+    "value": 12
+   },
+   {
     "key": "country",
     "value": null
    },
    {
     "key": "filetype",
-    "value": null
+    "value": "activity"
    },
    {
     "key": "iati_version",
-    "value": null
+    "value": "2.03"
    },
    {
     "key": "language",
@@ -408930,7 +409086,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 4
+    "value": 5
    },
    {
     "key": "country",
@@ -487799,16 +487955,20 @@
   "creator_user_id": null,
   "extras": [
    {
+    "key": "activity_count",
+    "value": 1
+   },
+   {
     "key": "country",
     "value": null
    },
    {
     "key": "filetype",
-    "value": null
+    "value": "activity"
    },
    {
     "key": "iati_version",
-    "value": null
+    "value": "2.03"
    },
    {
     "key": "language",
@@ -532838,7 +532998,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 479
+    "value": 492
    },
    {
     "key": "country",
@@ -532916,7 +533076,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2205
+    "value": 2204
    },
    {
     "key": "country",
@@ -581278,7 +581438,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1
+    "value": 2
    },
    {
     "key": "country",
@@ -603458,7 +603618,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1126
+    "value": 1127
    },
    {
     "key": "country",
@@ -603536,7 +603696,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1309
+    "value": 1276
    },
    {
     "key": "country",
@@ -603614,7 +603774,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1384
+    "value": 1417
    },
    {
     "key": "country",
@@ -603692,7 +603852,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 706
+    "value": 705
    },
    {
     "key": "country",
@@ -603770,7 +603930,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1017
+    "value": 1081
    },
    {
     "key": "country",
@@ -603848,7 +604008,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1542
+    "value": 1164
    },
    {
     "key": "country",
@@ -603926,7 +604086,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 956
+    "value": 1272
    },
    {
     "key": "country",
@@ -604004,7 +604164,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1575
+    "value": 1708
    },
    {
     "key": "country",
@@ -604082,7 +604242,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1851
+    "value": 1977
    },
    {
     "key": "country",
@@ -604160,7 +604320,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1815
+    "value": 1773
    },
    {
     "key": "country",
@@ -604238,7 +604398,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1779
+    "value": 1683
    },
    {
     "key": "country",
@@ -604316,7 +604476,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2494
+    "value": 2286
    },
    {
     "key": "country",
@@ -604394,7 +604554,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2674
+    "value": 2700
    },
    {
     "key": "country",
@@ -604472,7 +604632,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2598
+    "value": 2678
    },
    {
     "key": "country",
@@ -604550,7 +604710,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2528
+    "value": 2556
    },
    {
     "key": "country",
@@ -604628,7 +604788,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2556
+    "value": 2700
    },
    {
     "key": "country",
@@ -604706,7 +604866,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2700
+    "value": 2502
    },
    {
     "key": "country",
@@ -604784,7 +604944,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 830
+    "value": 862
    },
    {
     "key": "country",
@@ -610077,16 +610237,20 @@
   "creator_user_id": null,
   "extras": [
    {
+    "key": "activity_count",
+    "value": 1
+   },
+   {
     "key": "country",
     "value": null
    },
    {
     "key": "filetype",
-    "value": null
+    "value": "activity"
    },
    {
     "key": "iati_version",
-    "value": null
+    "value": "2.03"
    },
    {
     "key": "language",
@@ -637795,6 +637959,80 @@
   ],
   "state": "active",
   "title": "su-impala-organisation",
+  "type": "dataset"
+ },
+ "sudanese-youth-network-organisation-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": "organisation"
+   },
+   {
+    "key": "iati_version",
+    "value": "2.03"
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "ddd19d28-822e-4049-9b1f-45eba18f28d1",
+  "license_id": "odc-pddl",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "sudanese-youth-network-organisation-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2026-12-05T21:23:00+00:00",
+   "description": "",
+   "id": "e415b4fb-b3c2-4e02-a3d5-a87d70cf8506",
+   "image_url": null,
+   "is_organization": true,
+   "name": "sudanese-youth-network",
+   "state": "active",
+   "title": "Sudanese Youth Network for Ending the War and Establishing a Democratic Civil Transformation (SYN)",
+   "type": "organization"
+  },
+  "owner_org": "e415b4fb-b3c2-4e02-a3d5-a87d70cf8506",
+  "private": false,
+  "publisher_country": "SD",
+  "publisher_iati_id": "XI-IATI-SYN",
+  "publisher_organization_type": "23",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/organizationXmlFiles/sudanese-youth-network-organisation.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "sudanese-youth-network-organisation-publisher",
   "type": "dataset"
  },
  "sudanese-youth-network-syn": {
@@ -839398,7 +839636,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 4
+    "value": 104
    },
    {
     "key": "country",
@@ -839475,16 +839713,20 @@
   "creator_user_id": null,
   "extras": [
    {
+    "key": "activity_count",
+    "value": 1
+   },
+   {
     "key": "country",
     "value": null
    },
    {
     "key": "filetype",
-    "value": null
+    "value": "activity"
    },
    {
     "key": "iati_version",
-    "value": null
+    "value": "2.03"
    },
    {
     "key": "language",
@@ -1065397,6 +1065639,80 @@
   ],
   "state": "active",
   "title": "yffhsd-org",
+  "type": "dataset"
+ },
+ "yi-lab-organisation-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": "organisation"
+   },
+   {
+    "key": "iati_version",
+    "value": "2.03"
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "d24f6dc2-7fa5-4806-b32c-317493f62e69",
+  "license_id": "",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "yi-lab-organisation-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2026-11-25T17:22:00+00:00",
+   "description": "",
+   "id": "fc311636-f497-4137-b347-d6534495faba",
+   "image_url": null,
+   "is_organization": true,
+   "name": "yi-lab",
+   "state": "active",
+   "title": "Youth Innovation Lab Nepal",
+   "type": "organization"
+  },
+  "owner_org": "fc311636-f497-4137-b347-d6534495faba",
+  "private": false,
+  "publisher_country": "NP",
+  "publisher_iati_id": "NP-CRO-177439-074-075",
+  "publisher_organization_type": "22",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/organizationXmlFiles/yi-lab-organisation.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "yi-lab-organisation-publisher",
   "type": "dataset"
  },
  "yipl-organisation": {
