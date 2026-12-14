@@ -3363,80 +3363,6 @@
   "title": "aahusa-activities",
   "type": "dataset"
  },
- "aahusa-activity-publisher": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": null
-   },
-   {
-    "key": "iati_version",
-    "value": null
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "9d88e933-3d3e-453d-a231-66e5c4190df5",
-  "license_id": "other-open",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "aahusa-activity-publisher",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:45:00+00:00",
-   "description": "",
-   "id": "dd9b8d0c-99d0-4922-8d1e-35447c0026cc",
-   "image_url": null,
-   "is_organization": true,
-   "name": "aahusa",
-   "state": "active",
-   "title": "Action Against Hunger USA",
-   "type": "organization"
-  },
-  "owner_org": "dd9b8d0c-99d0-4922-8d1e-35447c0026cc",
-  "private": false,
-  "publisher_country": "US",
-  "publisher_iati_id": "US-EIN-13-3327220",
-  "publisher_organization_type": "21",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://iatipublisher-prod.s3.amazonaws.com/xml/mergedActivityXml/aahusa-activities.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "aahusa-activity-publisher",
-  "type": "dataset"
- },
  "aahusa-organisation-publisher": {
   "author": null,
   "author_email": null,
@@ -116356,7 +116282,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1829
+    "value": 1833
    },
    {
     "key": "country",
@@ -128590,7 +128516,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 3394
+    "value": 3396
    },
    {
     "key": "country",
@@ -317988,7 +317914,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1244
+    "value": 1250
    },
    {
     "key": "country",
@@ -318066,7 +317992,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1257
+    "value": 1260
    },
    {
     "key": "country",
@@ -318144,7 +318070,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1752
+    "value": 1710
    },
    {
     "key": "country",
@@ -318222,7 +318148,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 548
+    "value": 540
    },
    {
     "key": "country",
@@ -318378,7 +318304,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 3024
+    "value": 3029
    },
    {
     "key": "country",
@@ -532998,7 +532924,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 492
+    "value": 493
    },
    {
     "key": "country",
@@ -587901,6 +587827,80 @@
   "title": "samdhana_institute-organisation",
   "type": "dataset"
  },
+ "samrc-activity-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": null
+   },
+   {
+    "key": "iati_version",
+    "value": null
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "9cf36df7-91d7-4eb5-beca-b0ea3a54e74f",
+  "license_id": "odc-by",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "samrc-activity-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2025-12-01T11:38:00+00:00",
+   "description": "",
+   "id": "56678fc8-47ef-417f-a2d7-86de1b984cde",
+   "image_url": null,
+   "is_organization": true,
+   "name": "samrc",
+   "state": "active",
+   "title": "South African Medical Research Council",
+   "type": "organization"
+  },
+  "owner_org": "56678fc8-47ef-417f-a2d7-86de1b984cde",
+  "private": false,
+  "publisher_country": "ZA",
+  "publisher_iati_id": "XI-GRID-grid.415021.3",
+  "publisher_organization_type": "80",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/xml/mergedActivityXml/samrc-activities.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "samrc-activity-publisher",
+  "type": "dataset"
+ },
  "samrc-organisation-publisher": {
   "author": null,
   "author_email": null,
@@ -640843,6 +640843,80 @@
   ],
   "state": "active",
   "title": "taf-998",
+  "type": "dataset"
+ },
+ "taf-activity-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": null
+   },
+   {
+    "key": "iati_version",
+    "value": null
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "03fb568d-4c80-4b30-85a9-d07d2c067090",
+  "license_id": "cc-by-sa",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "taf-activity-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2025-12-01T11:42:00+00:00",
+   "description": "",
+   "id": "974f4559-3cad-4dcf-a6b2-1b0f580f905f",
+   "image_url": null,
+   "is_organization": true,
+   "name": "taf",
+   "state": "active",
+   "title": "The Asia Foundation",
+   "type": "organization"
+  },
+  "owner_org": "974f4559-3cad-4dcf-a6b2-1b0f580f905f",
+  "private": false,
+  "publisher_country": "US",
+  "publisher_iati_id": "US-EIN-941191246",
+  "publisher_organization_type": "21",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/xml/mergedActivityXml/taf-activities.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "taf-activity-publisher",
   "type": "dataset"
  },
  "taf-af": {
@@ -780745,6 +780819,80 @@
   ],
   "state": "active",
   "title": "transparently_lebanese-activities",
+  "type": "dataset"
+ },
+ "transportforcairo-activity-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": null
+   },
+   {
+    "key": "iati_version",
+    "value": null
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "d9cf8e33-bc4c-4f09-98bb-5d8face1edb0",
+  "license_id": "cc-by",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "transportforcairo-activity-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2026-11-26T13:24:00+00:00",
+   "description": "",
+   "id": "f7151224-a50c-4d2b-9bf0-0ec10b2f9537",
+   "image_url": null,
+   "is_organization": true,
+   "name": "transportforcairo",
+   "state": "active",
+   "title": "Transport for Cairo L.L.C.",
+   "type": "organization"
+  },
+  "owner_org": "f7151224-a50c-4d2b-9bf0-0ec10b2f9537",
+  "private": false,
+  "publisher_country": "EG",
+  "publisher_iati_id": "EG-CR-93167",
+  "publisher_organization_type": "70",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/xml/mergedActivityXml/transportforcairo-activities.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "transportforcairo-activity-publisher",
   "type": "dataset"
  },
  "transportforcairo-organisation-publisher": {
@@ -960453,6 +960601,80 @@
   ],
   "state": "active",
   "title": "ustda-zambia",
+  "type": "dataset"
+ },
+ "usyd-activity-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": null
+   },
+   {
+    "key": "iati_version",
+    "value": null
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "fc6a3342-5107-4641-ad28-f4b50020a22c",
+  "license_id": "",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "usyd-activity-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2026-04-22T22:40:00+00:00",
+   "description": "",
+   "id": "2732c7be-cea7-7e52-713a-69e94e6da27d",
+   "image_url": null,
+   "is_organization": true,
+   "name": "usyd",
+   "state": "active",
+   "title": "The University of Sydney",
+   "type": "organization"
+  },
+  "owner_org": "2732c7be-cea7-7e52-713a-69e94e6da27d",
+  "private": false,
+  "publisher_country": "AU",
+  "publisher_iati_id": "AU-ABN-15211513464",
+  "publisher_organization_type": "80",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/xml/mergedActivityXml/usyd-activities.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "usyd-activity-publisher",
   "type": "dataset"
  },
  "usyd-organisation-publisher": {
