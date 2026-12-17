@@ -6,6 +6,9 @@ export PGPASS="vagrant"
 export PGDATABASE="dstore"
 export PGHOST="/var/run/postgresql"
 export PAGER=
+# exchange rates, outside the checkout (/home/ctrack/exchange on the servers,
+# which run as ctrack); box/cron-freechange refreshes them weekly
+export EXCHANGE_DATA_DIR="$HOME/exchange"
 #export GITCRON="PUSH" #read and write git cronjobs
 
 
