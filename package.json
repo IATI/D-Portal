@@ -3,6 +3,9 @@
   "d-portal": "dflat/js/cmd.wrap.js",
   "dflat": "dflat/js/cmd.wrap.js"
  },
+ "browser": {
+  "./dflat/js/exchange_rates.js": "./dflat/js/exchange_rates_browser.js"
+ },
  "dependencies": {
   "brace": "0",
   "chartist": "1",

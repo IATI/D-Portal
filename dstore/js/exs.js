@@ -4,7 +4,10 @@
 const exs={}
 export default exs
 
-import freechange from "freechange/month.js"
+import exchange_rates from "../../dflat/js/exchange_rates.js"
+
+// monthly rates, from EXCHANGE_DATA_DIR when it is set
+const freechange=exchange_rates.load_month()
 
 
 var ls=function(a) { console.log(util.inspect(a,{depth:null})); }
