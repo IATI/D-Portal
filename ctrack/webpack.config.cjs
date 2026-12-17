@@ -1,6 +1,7 @@
 const path = require('path');
 
 const webpack = require('webpack');
+const exchange_rates_plugin = require('../dflat/js/exchange_rates_webpack.cjs');
 
 const package = require('../package.json');
 console.log("VERSION == "+package.version)
@@ -14,6 +15,7 @@ module.exports = {
     new webpack.ProvidePlugin({
       process: 'process/browser',
     }),
+    exchange_rates_plugin(),
   ],
   entry: './js/ctrack.js',
   resolve: {

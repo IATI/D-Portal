@@ -1,6 +1,7 @@
 // Import the IATI standard example activity (2.03, see fixtures/README.md) into a scratch SQLite database
 // and check what was written, including the currency conversions done at
-// import time. Expected values are worked out from the example XML.
+// import time. Expected values are worked out from the example XML, and the
+// conversions from the rates in fixtures/exchange.
 
 import { test, before, after } from "node:test"
 import assert from "node:assert/strict"
@@ -24,6 +25,9 @@ const day = function(iso) { return Date.parse(iso + "T00:00:00Z") / 86400000 }
 const env = { ...process.env }
 delete env.DSTORE_PG
 delete env.DSTORE_PGRO
+
+// fixed rates, so the weekly rate download can't change the expected values
+env.EXCHANGE_DATA_DIR = root + "/test/fixtures/exchange"
 
 const dstore = function(...args)
 {
@@ -81,7 +85,7 @@ test("one transaction, converted from EUR at the January 2012 rate", function()
 	assert.equal(t.trans_currency, "EUR")
 	assert.equal(t.trans_value, 1000)
 	assert.equal(t.trans_eur, 1000)
-	// if these change, the exchange rate data (freechange) has changed
+	// 1000 EUR at the January 2012 rates in fixtures/exchange
 	assert.equal(t.trans_usd.toFixed(2), "1291.35")
 	assert.equal(t.trans_gbp.toFixed(2), "832.05")
 	assert.equal(t.trans_cad.toFixed(2), "1308.23")
@@ -99,7 +103,7 @@ test("budget and planned disbursements, split across countries and sectors", fun
 		assert.equal(b.budget_value, 750)
 		assert.equal(b.budget_currency, "EUR")
 		assert.equal(b.budget_day_start, day("2014-01-01"))
-		// if this changes, the exchange rate data (freechange) has changed
+		// 750 EUR at the January 2014 rate in fixtures/exchange
 		assert.equal(b.budget_usd.toFixed(2), "1020.91")
 	}
 })

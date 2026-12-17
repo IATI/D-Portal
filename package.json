@@ -3,6 +3,9 @@
   "d-portal": "dflat/js/cmd.wrap.js",
   "dflat": "dflat/js/cmd.wrap.js"
  },
+ "browser": {
+  "./dflat/js/exchange_rates.js": "./dflat/js/exchange_rates_browser.js"
+ },
  "dependencies": {
   "brace": "0",
   "chartist": "1",
@@ -12,7 +15,7 @@
   "entities": "8",
   "express": "5",
   "express-fileupload": "1",
-  "freechange": "git+https://github.com/xriss/freechange.git#afc9cb88f59ae54fe6de761d63750c4e5039fc0a",
+  "freechange": "github:IATI/freechange#v2.0.1",
   "fs-extra": "11",
   "htmlparser": "1",
   "jquery": "3",

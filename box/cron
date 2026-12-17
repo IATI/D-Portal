@@ -16,17 +16,14 @@ sudo certbot renew
 
 	TS
 
+# Weekly, on every server: it writes only to $EXCHANGE_DATA_DIR, not to git.
+cron_freechange_status=0
 if [[ $(date +%u) -eq 1 ]]; then
-echo
-echo "it is a sunday night"
-echo
-
-if [ "$GITCRON" == "PUSH" ]; then
-echo "and we are ready to push"
-echo
-/dportal/box/cron-freechange 2>&1
-fi
-
+	echo
+	echo "it is a sunday night"
+	echo
+	/dportal/box/cron-freechange 2>&1
+	cron_freechange_status=$?
 fi
 
 	TS
@@ -62,11 +59,17 @@ cron_build_status=$?
 
 	TS
 
-# The steps after cron-build don't depend on it, so they ran anyway. Exit
+# The steps after a failed step don't depend on it, so they ran anyway. Exit
 # with an error so the failure shows. Under systemd (the Ansible nightly unit)
 # the job is marked failed; under crontab the exit code is ignored, and only
 # the log shows it.
+failed=0
+if [ $cron_freechange_status -ne 0 ] ; then
+	echo "cron-freechange failed, see above"
+	failed=1
+fi
 if [ $cron_build_status -ne 0 ] ; then
 	echo "cron-build failed, see above"
-	exit 1
+	failed=1
 fi
+exit $failed

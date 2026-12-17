@@ -1,6 +1,7 @@
 const path = require('path');
 
 const webpack = require('webpack');
+const exchange_rates_plugin = require('./js/exchange_rates_webpack.cjs');
 
 
 const package = require('../package.json');
@@ -15,6 +16,7 @@ module.exports = {
     new webpack.ProvidePlugin({
       process: 'process/browser',
     }),
+    exchange_rates_plugin(),
   ],
   entry: './js/savi.js',
   resolve: {

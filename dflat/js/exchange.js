@@ -4,7 +4,10 @@
 const exchange={}
 export default exchange
 
-import freechange from "freechange/month.js"
+import exchange_rates from "./exchange_rates.js"
+
+// monthly rates, from EXCHANGE_DATA_DIR when it is set
+const freechange=exchange_rates.load_month()
 
 
 exchange.by_monthly_average=function(value,to_currency,from_currency,isodate)
