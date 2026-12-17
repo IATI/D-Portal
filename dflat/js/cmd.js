@@ -84,6 +84,35 @@ cmd.run=async function(argv)
 		return
 	}
 
+	if( argv._[0]=="exchange-rates" )
+	{
+		const exchange_rates = (await import("./exchange_rates.js")).default
+		const [subcommand, previous_dir] = argv._.slice(1)
+		const rates_dir = process.env.EXCHANGE_DATA_DIR
+		if(!rates_dir)
+		{
+			console.error("dflat exchange-rates: EXCHANGE_DATA_DIR is not set")
+			process.exit(1)
+		}
+		if( subcommand=="seed" )
+		{
+			exchange_rates.choose_dir(rates_dir)
+		}
+		else if( subcommand=="check" && previous_dir )
+		{
+			const problems = exchange_rates.dir_problems(rates_dir, String(previous_dir))
+			for(const problem of problems) { console.error(`dflat exchange-rates: ${problem}`) }
+			if(problems.length>0) { process.exit(1) }
+			console.log(`dflat exchange-rates: ${rates_dir} passed its checks`)
+		}
+		else
+		{
+			console.error("usage: dflat exchange-rates seed | check <previous folder>")
+			process.exit(1)
+		}
+		return
+	}
+
 	// these import json/codelists.json (dflat.js through savi.js), which
 	// "dflat fetch codelists" creates, so load them after fetch has had its turn
 	const dflat        = (await import("./dflat.js")).default
@@ -322,6 +351,15 @@ Fetch only the code lists into json/codelists.json, for the nightly job.
 Writes nothing if any list fails to download, is empty, or has lost more than
 a little of its codes since the last fetch. Use --force to accept a list that
 has genuinely lost codes.
+
+>	dflat exchange-rates seed
+>	dflat exchange-rates check <previous folder>
+
+For box/cron-freechange, on the folder named by EXCHANGE_DATA_DIR. seed copies
+any missing rate files into it from the pinned freechange package. check
+compares its rates with those in the previous folder, and lists the problems
+and exits 1 if there are any. dflat runs from its own folder, so give both
+folders as absolute paths.
 
 >	dflat frankenstein 
 

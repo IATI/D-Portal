@@ -1,24 +1,92 @@
+#!/usr/bin/env bash
 cd `dirname $0`
 cd ..
 
+# Refresh the exchange rates in $EXCHANGE_DATA_DIR from their sources, with
+# the pinned freechange package's command. Run weekly by box/cron. Backs the
+# folder up first, and puts the backup back only if the result fails
+# D-Portal's checks, so the site keeps the last good rates. Commits and
+# pushes nothing. Exits non-zero if anything failed, so box/cron can report it.
+
 echo
-echo " Updating freechange data "
+echo " Updating exchange rates "
 echo
 
 source /dportal/box/env.sh
 
+rates_dir="$EXCHANGE_DATA_DIR"
+if [ -z "$rates_dir" ] ; then
+	echo "cron-freechange: EXCHANGE_DATA_DIR is not set"
+	exit 1
+fi
 
-mkdir -p tmp
-cd tmp
+# backups are named <folder>.YYYY-MM-DD; keep this many
+keep_backups=4
+backup_dir="$rates_dir.$(date +%Y-%m-%d)"
 
-rm -rf freechange
-git clone git@github.com:xriss/freechange.git
-cd freechange
-npm install
-./freechange download
-./npm-publish
-cd ..
+# put the backup back, keeping a copy of the rejected folder as <folder>.rejected
+# to look at. The files are put back one at a time, each copied in and renamed
+# into place, so the folder never goes missing: a process that started while it
+# was gone would set it up again from the package.
+# Known limitation: a file that was already unreadable before the run stays
+# as it is, so every run fails until it is deleted; the next run then copies
+# it from the package.
+restore() {
+	echo "cron-freechange: $1, so putting back $backup_dir"
+	local restored=1
+	rm -rf "$rates_dir.rejected"
+	local rejected_note="the rejected rates are in $rates_dir.rejected"
+	cp -a "$rates_dir" "$rates_dir.rejected" || rejected_note="the rejected rates could not be kept"
+	local backup_file name
+	for backup_file in "$backup_dir"/* ; do
+		name=$(basename "$backup_file")
+		cp -p "$backup_file" "$rates_dir/$name.restoring" \
+			&& mv -f "$rates_dir/$name.restoring" "$rates_dir/$name" \
+			|| restored=0
+	done
+	# files the rejected download added
+	local rates_file
+	for rates_file in "$rates_dir"/* ; do
+		[ -e "$backup_dir/$(basename "$rates_file")" ] || rm -f "$rates_file" || restored=0
+	done
+	if [ $restored -eq 1 ] ; then
+		echo "cron-freechange: restored, $rejected_note"
+	else
+		echo "cron-freechange: could not restore $backup_dir, check $rates_dir by hand"
+	fi
+	exit 1
+}
 
-cd ..
+# a new server's folder doesn't exist yet
+dflat/dflat exchange-rates seed || { echo "cron-freechange: could not set up $rates_dir" ; exit 1 ; }
 
+# a second run on the same day replaces that day's backup
+rm -rf "$backup_dir"
+if ! cp -a "$rates_dir" "$backup_dir" ; then
+	echo "cron-freechange: could not back up $rates_dir, so nothing was downloaded"
+	exit 1
+fi
 
+# freechange exits 1 when a source fails, but every file it did write is
+# whole and merged with its old data, so the other sources' new rates may
+# be good. So the exit status is reported, and the checks decide what is kept.
+download_failed=0
+if ! node_modules/.bin/freechange download --dir "$rates_dir" ; then
+	echo "cron-freechange: the download reported a failure, see above"
+	download_failed=1
+fi
+
+dflat/dflat exchange-rates check "$backup_dir" || restore "the rates failed their checks"
+
+# delete all but the newest backups; the date names sort oldest first
+backups=( "$rates_dir".[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9] )
+for (( i=0 ; i < ${#backups[@]} - keep_backups ; i++ )) ; do
+	rm -rf "${backups[$i]}"
+done
+
+if [ $download_failed -ne 0 ] ; then
+	echo "cron-freechange: some sources failed; what did update passed the checks and is kept"
+	exit 1
+fi
+
+echo "cron-freechange: exchange rates updated"
