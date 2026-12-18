@@ -5343,6 +5343,158 @@
   "title": "abdo",
   "type": "dataset"
  },
+ "abf-skane-activity-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "activity_count",
+    "value": 1
+   },
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": "activity"
+   },
+   {
+    "key": "iati_version",
+    "value": "2.03"
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "19b53cca-d6ff-43d0-8773-be37370c1c0c",
+  "license_id": "other-pd",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "abf-skane-activity-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2026-12-14T09:24:00+00:00",
+   "description": "",
+   "id": "deef1f91-f291-4223-9ccb-2d64086cf470",
+   "image_url": null,
+   "is_organization": true,
+   "name": "abf-skane",
+   "state": "active",
+   "title": "ABF Skåne",
+   "type": "organization"
+  },
+  "owner_org": "deef1f91-f291-4223-9ccb-2d64086cf470",
+  "private": false,
+  "publisher_country": "SE",
+  "publisher_iati_id": "SE-ON-845000-2921",
+  "publisher_organization_type": "23",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/xml/mergedActivityXml/abf-skane-activities.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "abf-skane-activity-publisher",
+  "type": "dataset"
+ },
+ "abf-skane-organisation-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": "organisation"
+   },
+   {
+    "key": "iati_version",
+    "value": "2.03"
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "af9dcc02-6ecb-4ba1-be3a-fd804b1cdddf",
+  "license_id": "other-pd",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "abf-skane-organisation-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2026-12-14T09:24:00+00:00",
+   "description": "",
+   "id": "deef1f91-f291-4223-9ccb-2d64086cf470",
+   "image_url": null,
+   "is_organization": true,
+   "name": "abf-skane",
+   "state": "active",
+   "title": "ABF Skåne",
+   "type": "organization"
+  },
+  "owner_org": "deef1f91-f291-4223-9ccb-2d64086cf470",
+  "private": false,
+  "publisher_country": "SE",
+  "publisher_iati_id": "SE-ON-845000-2921",
+  "publisher_organization_type": "23",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/organizationXmlFiles/abf-skane-organisation.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "abf-skane-organisation-publisher",
+  "type": "dataset"
+ },
  "abfhalsingland-organisation-publisher": {
   "author": null,
   "author_email": null,
@@ -37470,7 +37622,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 72
+    "value": 73
    },
    {
     "key": "country",
@@ -38094,7 +38246,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2
+    "value": 3
    },
    {
     "key": "country",
@@ -38250,7 +38402,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 706
+    "value": 709
    },
    {
     "key": "country",
@@ -38328,7 +38480,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 100
+    "value": 101
    },
    {
     "key": "country",
@@ -38484,7 +38636,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 10
+    "value": 11
    },
    {
     "key": "country",
@@ -39186,7 +39338,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 22
+    "value": 23
    },
    {
     "key": "country",
@@ -39264,7 +39416,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 3
+    "value": 4
    },
    {
     "key": "country",
@@ -40278,7 +40430,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 246
+    "value": 247
    },
    {
     "key": "country",
@@ -41058,7 +41210,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 121
+    "value": 122
    },
    {
     "key": "country",
@@ -41760,7 +41912,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 5
+    "value": 6
    },
    {
     "key": "country",
@@ -43316,7 +43468,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 154
+    "value": 155
    },
    {
     "key": "country",
@@ -43550,7 +43702,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 89
+    "value": 90
    },
    {
     "key": "country",
@@ -43862,7 +44014,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 15
+    "value": 17
    },
    {
     "key": "country",
@@ -44018,7 +44170,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 96
+    "value": 97
    },
    {
     "key": "country",
@@ -51919,6 +52071,80 @@
   ],
   "state": "active",
   "title": "amnesty-org",
+  "type": "dataset"
+ },
+ "ampedinnovation-activity-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": null
+   },
+   {
+    "key": "iati_version",
+    "value": null
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "7fd1ed09-56c8-436e-b45e-2ff98cf48be3",
+  "license_id": "",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "ampedinnovation-activity-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2025-12-01T11:46:00+00:00",
+   "description": "",
+   "id": "d4c3aff2-736a-4be5-b210-050957b2e5ab",
+   "image_url": null,
+   "is_organization": true,
+   "name": "ampedinnovation",
+   "state": "active",
+   "title": "Amped Innovation PBC",
+   "type": "organization"
+  },
+  "owner_org": "d4c3aff2-736a-4be5-b210-050957b2e5ab",
+  "private": false,
+  "publisher_country": "US",
+  "publisher_iati_id": "US-EIN-47-5412885",
+  "publisher_organization_type": "70",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/xml/mergedActivityXml/ampedinnovation-activities.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "ampedinnovation-activity-publisher",
   "type": "dataset"
  },
  "ampedinnovation-organisation-publisher": {
@@ -116738,7 +116964,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1838
+    "value": 1839
    },
    {
     "key": "country",
@@ -128972,7 +129198,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 3406
+    "value": 3408
    },
    {
     "key": "country",
@@ -149020,7 +149246,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 3029
+    "value": 3032
    },
    {
     "key": "country",
@@ -149098,7 +149324,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 3029
+    "value": 3032
    },
    {
     "key": "country",
@@ -149176,7 +149402,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 3029
+    "value": 3032
    },
    {
     "key": "country",
@@ -149254,7 +149480,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 3029
+    "value": 3032
    },
    {
     "key": "country",
@@ -149332,7 +149558,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 3029
+    "value": 3032
    },
    {
     "key": "country",
@@ -149410,7 +149636,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 3029
+    "value": 3032
    },
    {
     "key": "country",
@@ -149488,7 +149714,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 3024
+    "value": 3026
    },
    {
     "key": "country",
@@ -260151,2498 +260377,6 @@
   "title": "ec-intpa-zw",
   "type": "dataset"
  },
- "ec-near-189": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 33
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "d4f16c84-6a9d-4bf1-b382-1303c7e6d937",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-189",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_NEAR_C_189.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-189",
-  "type": "dataset"
- },
- "ec-near-589": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 10
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "92530a0f-7339-439a-8946-eea03e869ef7",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-589",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_NEAR_C_589.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-589",
-  "type": "dataset"
- },
- "ec-near-619": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 1
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "f14aa11b-cc4e-4aa7-a88d-4505e4f26bb1",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-619",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_NEAR_C_619.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-619",
-  "type": "dataset"
- },
- "ec-near-88": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 13
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "a7363440-9160-4fd3-997e-ec56c220b28b",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-88",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_NEAR_C_88.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-88",
-  "type": "dataset"
- },
- "ec-near-89": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 749
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "98b194ca-3eaf-4b6a-8661-423ab0f1af67",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-89",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_NEAR_C_89.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-89",
-  "type": "dataset"
- },
- "ec-near-998": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 721
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "c10ee812-2f4f-4420-88ce-5c31490f7222",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-998",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_NEAR_C_998.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-998",
-  "type": "dataset"
- },
- "ec-near-al": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 290
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "0c4f54b8-2d34-4a73-9a29-f7a5da3d0794",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-al",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_NEAR_C_AL.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-al",
-  "type": "dataset"
- },
- "ec-near-am": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 103
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "da490b7a-0842-4bd7-b707-bce3171d41fc",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-am",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_NEAR_C_AM.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-am",
-  "type": "dataset"
- },
- "ec-near-az": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 62
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "0ea6c029-a76f-4ac3-9fc9-4a68b01d60e8",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-az",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_NEAR_C_AZ.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-az",
-  "type": "dataset"
- },
- "ec-near-ba": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 369
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "9f38d832-2dc2-4d38-a51a-488b4bb3dc8a",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-ba",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_NEAR_C_BA.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-ba",
-  "type": "dataset"
- },
- "ec-near-by": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 78
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "6094121f-dc89-4c2c-b9f1-9f7076ec7281",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-by",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_NEAR_C_BY.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-by",
-  "type": "dataset"
- },
- "ec-near-dz": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 118
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "459b0e41-36af-4be2-9a13-7cbb7c9ede3f",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-dz",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_NEAR_C_DZ.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-dz",
-  "type": "dataset"
- },
- "ec-near-eg": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 169
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "b993cde2-9169-4d2f-9628-14551eba8f48",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-eg",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_NEAR_C_EG.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-eg",
-  "type": "dataset"
- },
- "ec-near-ge": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 140
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "40985870-14df-4778-be16-d6fa2ab7b837",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-ge",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_NEAR_C_GE.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-ge",
-  "type": "dataset"
- },
- "ec-near-hr": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 105
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "f9e15a62-87a8-40f4-848a-b9778e9087de",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-hr",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_NEAR_C_HR.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-hr",
-  "type": "dataset"
- },
- "ec-near-iati_organisation_near": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "organisation"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "6470a806-b03f-4f29-a748-54e2e1304b9d",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-iati_organisation_near",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/iati_organisation_near.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-iati_organisation_near",
-  "type": "dataset"
- },
- "ec-near-il": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 36
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "5247184c-5f07-4323-ba5b-ce8e42185c53",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-il",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_NEAR_C_IL.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-il",
-  "type": "dataset"
- },
- "ec-near-jo": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 158
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "db632e13-6b10-4a91-bc7a-5e3fb56e317d",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-jo",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_NEAR_C_JO.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-jo",
-  "type": "dataset"
- },
- "ec-near-lb": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 154
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "ae24fc75-7e88-4c4d-9d3c-77e29e3dface",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-lb",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_NEAR_C_LB.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-lb",
-  "type": "dataset"
- },
- "ec-near-ly": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 65
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "6bd0402f-fcd5-4766-8bb7-46c70cc0829a",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-ly",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_NEAR_C_LY.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-ly",
-  "type": "dataset"
- },
- "ec-near-ma": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 178
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "5eaa4f46-275a-45d4-9520-cd195d9d19ee",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-ma",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_NEAR_C_MA.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-ma",
-  "type": "dataset"
- },
- "ec-near-md": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 121
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "b73524d7-3610-4b55-b405-30ab7107232c",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-md",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_NEAR_C_MD.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-md",
-  "type": "dataset"
- },
- "ec-near-me": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 192
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "a2a87143-70dd-4da3-826e-9d39f82a7b61",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-me",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_NEAR_C_ME.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-me",
-  "type": "dataset"
- },
- "ec-near-mk": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 365
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "4d7c1e53-b744-4eac-b69c-45012161b47c",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-mk",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_NEAR_C_MK.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-mk",
-  "type": "dataset"
- },
- "ec-near-ps": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 252
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "d906448f-0519-4ec4-b181-3d05b789614a",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-ps",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_NEAR_C_PS.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-ps",
-  "type": "dataset"
- },
- "ec-near-rs": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 552
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "576a5658-2c98-44ba-a605-c79f86f024ed",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-rs",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_NEAR_C_RS.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-rs",
-  "type": "dataset"
- },
- "ec-near-ru": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 2
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "eec0d70d-23ca-4946-8a6c-12cc875bb4b2",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-ru",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_NEAR_C_RU.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-ru",
-  "type": "dataset"
- },
- "ec-near-sy": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 92
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "a0effbe2-b01f-4128-9453-7a46a6de22e9",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-sy",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_NEAR_C_SY.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-sy",
-  "type": "dataset"
- },
- "ec-near-tn": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 211
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "e3a4ae44-76e1-4cf8-9b40-9b23a889efd2",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-tn",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_NEAR_C_TN.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-tn",
-  "type": "dataset"
- },
- "ec-near-tr": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 501
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "1b8316f1-cd00-4bee-8b7c-baaa1c2042d5",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-tr",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_NEAR_C_TR.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-tr",
-  "type": "dataset"
- },
- "ec-near-ua": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 337
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "117b277f-9479-4320-a65e-8bc17c702b69",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-ua",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_NEAR_C_UA.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-ua",
-  "type": "dataset"
- },
- "ec-near-xk": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 310
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "62b2adf7-21fb-47d2-8cf2-f92ca6a46cb7",
-  "license_id": "other-at",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "ec-near-xk",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:43:00+00:00",
-   "description": "",
-   "id": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-   "image_url": null,
-   "is_organization": true,
-   "name": "ec-near",
-   "state": "active",
-   "title": "European Commission - Neighbourhood and Enlargement Negotiations",
-   "type": "organization"
-  },
-  "owner_org": "0744f8a4-d09f-46ea-8cce-a5739c858568",
-  "private": false,
-  "publisher_country": null,
-  "publisher_iati_id": "XI-IATI-EC_NEAR",
-  "publisher_organization_type": "15",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://ec.europa.eu/international-partnerships/assets/iati/XI-IATI-EC_NEAR_C_XK.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "ec-near-xk",
-  "type": "dataset"
- },
  "ec-org": {
   "author": null,
   "author_email": null,
@@ -263336,7 +261070,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 9
+    "value": 12
    },
    {
     "key": "country",
@@ -282352,7 +280086,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 715
+    "value": 717
    },
    {
     "key": "country",
@@ -282430,7 +280164,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1103
+    "value": 1077
    },
    {
     "key": "country",
@@ -282508,7 +280242,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1122
+    "value": 1124
    },
    {
     "key": "country",
@@ -282586,7 +280320,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1175
+    "value": 1158
    },
    {
     "key": "country",
@@ -282664,7 +280398,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1291
+    "value": 1294
    },
    {
     "key": "country",
@@ -282742,7 +280476,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1200
+    "value": 1215
    },
    {
     "key": "country",
@@ -282820,7 +280554,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1385
+    "value": 1408
    },
    {
     "key": "country",
@@ -282898,7 +280632,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1458
+    "value": 1451
    },
    {
     "key": "country",
@@ -282976,7 +280710,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1469
+    "value": 1482
    },
    {
     "key": "country",
@@ -283054,7 +280788,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1898
+    "value": 1954
    },
    {
     "key": "country",
@@ -283132,7 +280866,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1846
+    "value": 1812
    },
    {
     "key": "country",
@@ -283210,7 +280944,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 775
+    "value": 777
    },
    {
     "key": "country",
@@ -283288,7 +281022,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1338
+    "value": 1321
    },
    {
     "key": "country",
@@ -283366,7 +281100,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 759
+    "value": 763
    },
    {
     "key": "country",
@@ -283522,7 +281256,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 832
+    "value": 844
    },
    {
     "key": "country",
@@ -283600,7 +281334,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 778
+    "value": 779
    },
    {
     "key": "country",
@@ -283678,7 +281412,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 747
+    "value": 741
    },
    {
     "key": "country",
@@ -283756,7 +281490,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 793
+    "value": 794
    },
    {
     "key": "country",
@@ -283834,7 +281568,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 903
+    "value": 945
    },
    {
     "key": "country",
@@ -310643,84 +308377,6 @@
   "title": "frankwater-org",
   "type": "dataset"
  },
- "fredenshus-activity-publisher": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "activity_count",
-    "value": 3
-   },
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": "activity"
-   },
-   {
-    "key": "iati_version",
-    "value": "2.03"
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "db2e900c-e55d-2728-ec41-69d3b56e5fdf",
-  "license_id": "notspecified",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "fredenshus-activity-publisher",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2026-02-12T11:09:00+00:00",
-   "description": "",
-   "id": "de9b766b-17ca-54dc-c127-698db48ac1a0",
-   "image_url": null,
-   "is_organization": true,
-   "name": "fredenshus",
-   "state": "active",
-   "title": "Fredens Hus",
-   "type": "organization"
-  },
-  "owner_org": "de9b766b-17ca-54dc-c127-698db48ac1a0",
-  "private": false,
-  "publisher_country": "SE",
-  "publisher_iati_id": "SE-ON-802416-0262",
-  "publisher_organization_type": "22",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://iatipublisher-prod.s3.amazonaws.com/xml/mergedActivityXml/fredenshus-activities.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "fredenshus-activity-publisher",
-  "type": "dataset"
- },
  "fredenshus-organisation-publisher": {
   "author": null,
   "author_email": null,
@@ -318600,7 +316256,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1253
+    "value": 1255
    },
    {
     "key": "country",
@@ -318834,7 +316490,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 534
+    "value": 533
    },
    {
     "key": "country",
@@ -318990,7 +316646,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 3036
+    "value": 3037
    },
    {
     "key": "country",
@@ -356775,7 +354431,7 @@
   "title": "hiil_mfa-activity",
   "type": "dataset"
  },
- "hiil_mfa-org": {
+ "hiil_mfa-organisation": {
   "author": null,
   "author_email": null,
   "creator_user_id": null,
@@ -356810,7 +354466,7 @@
   "license_title": "",
   "maintainer": null,
   "maintainer_email": null,
-  "name": "hiil_mfa-org",
+  "name": "hiil_mfa-organisation",
   "num_resources": 1,
   "organization": {
    "approval_status": "approved",
@@ -356846,7 +354502,7 @@
    }
   ],
   "state": "active",
-  "title": "hiil_mfa-org",
+  "title": "hiil_mfa-organisation",
   "type": "dataset"
  },
  "hirdasomalia": {
@@ -426367,7 +424023,7 @@
     "position": 0,
     "resource_type": null,
     "state": "active",
-    "url": "https://iatidata.intracen.org/IatiActivities.xml",
+    "url": "https://open.intracen.org/IatiActivities.xml",
     "url_type": null
    }
   ],
@@ -426441,7 +424097,7 @@
     "position": 0,
     "resource_type": null,
     "state": "active",
-    "url": "https://iatidata.intracen.org/IatIOrganization.xml",
+    "url": "https://open.intracen.org/IatIOrganization.xml",
     "url_type": null
    }
   ],
@@ -454821,6 +452477,80 @@
   ],
   "state": "active",
   "title": "limpal-colombia-org",
+  "type": "dataset"
+ },
+ "listeners-without-borders-organisation-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": "organisation"
+   },
+   {
+    "key": "iati_version",
+    "value": "2.03"
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "b036b6ee-619c-4b5d-83d8-dee83e80c5ea",
+  "license_id": "",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "listeners-without-borders-organisation-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2026-03-07T03:08:00+00:00",
+   "description": "",
+   "id": "28b6095d-ca96-f880-e193-69ab968459ba",
+   "image_url": null,
+   "is_organization": true,
+   "name": "listeners-without-borders",
+   "state": "active",
+   "title": "Listeners without Borders",
+   "type": "organization"
+  },
+  "owner_org": "28b6095d-ca96-f880-e193-69ab968459ba",
+  "private": false,
+  "publisher_country": "SE",
+  "publisher_iati_id": "SE-ON-802453-6503",
+  "publisher_organization_type": "21",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/organizationXmlFiles/listeners-without-borders-organisation.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "listeners-without-borders-organisation-publisher",
   "type": "dataset"
  },
  "lithuania_mfa-2014_2016": {
@@ -506709,26 +504439,22 @@
   "title": "mondefemmes-program2022",
   "type": "dataset"
  },
- "mondiaalfnv-act-21-25": {
+ "mondiaal_21-25": {
   "author": null,
   "author_email": null,
   "creator_user_id": null,
   "extras": [
-   {
-    "key": "activity_count",
-    "value": 59
-   },
    {
     "key": "country",
     "value": null
    },
    {
     "key": "filetype",
-    "value": "activity"
+    "value": null
    },
    {
     "key": "iati_version",
-    "value": "2.03"
+    "value": null
    },
    {
     "key": "language",
@@ -506743,12 +504469,12 @@
     "value": null
    }
   ],
-  "id": "672aac08-c19c-4016-bdcc-cc3384a1d8d7",
+  "id": "04ea8d10-e27a-4167-b357-f198076a80d8",
   "license_id": "odc-by",
   "license_title": "",
   "maintainer": null,
   "maintainer_email": null,
-  "name": "mondiaalfnv-act-21-25",
+  "name": "mondiaal_21-25",
   "num_resources": 1,
   "organization": {
    "approval_status": "approved",
@@ -506779,15 +504505,15 @@
     "position": 0,
     "resource_type": null,
     "state": "active",
-    "url": "https://www.fnv.nl/getmedia/eddff56b-b0f3-4234-9055-67dbd78b5744/mondiaalfnv-activities20250101.xml",
+    "url": "https://www.mondiaal-fnv.nl/wp-content/uploads/2026/12/Mondiaal_FNV_IATI_Activity.xls.xml",
     "url_type": null
    }
   ],
   "state": "active",
-  "title": "mondiaalfnv-act-21-25",
+  "title": "mondiaal_21-25",
   "type": "dataset"
  },
- "mondiaalfnv-org-1725": {
+ "mondiaal_org_17-25": {
   "author": null,
   "author_email": null,
   "creator_user_id": null,
@@ -506798,11 +504524,11 @@
    },
    {
     "key": "filetype",
-    "value": "organisation"
+    "value": null
    },
    {
     "key": "iati_version",
-    "value": "2.03"
+    "value": null
    },
    {
     "key": "language",
@@ -506817,12 +504543,12 @@
     "value": null
    }
   ],
-  "id": "7bda61b7-ba05-4f07-a162-1b2ffcae7a82",
+  "id": "031ed02a-e67e-48e2-8a56-7d5ad25e8cff",
   "license_id": "odc-by",
   "license_title": "",
   "maintainer": null,
   "maintainer_email": null,
-  "name": "mondiaalfnv-org-1725",
+  "name": "mondiaal_org_17-25",
   "num_resources": 1,
   "organization": {
    "approval_status": "approved",
@@ -506853,12 +504579,12 @@
     "position": 0,
     "resource_type": null,
     "state": "active",
-    "url": "https://www.fnv.nl/getmedia/c23f573a-0c6a-4595-a184-01269a4b370c/mondiaalfnv-org-251029.xml",
+    "url": "https://www.mondiaal-fnv.nl/wp-content/uploads/2026/12/mondiaalfnv-org-261216.xml",
     "url_type": null
    }
   ],
   "state": "active",
-  "title": "mondiaalfnv-org-1725",
+  "title": "mondiaal_org_17-25",
   "type": "dataset"
  },
  "montrose_llp-activity": {
@@ -520238,7 +517964,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 3
+    "value": 2
    },
    {
     "key": "country",
@@ -564898,7 +562624,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 20
+    "value": 21
    },
    {
     "key": "country",
@@ -571987,6 +569713,158 @@
   ],
   "state": "active",
   "title": "pumpaid-org",
+  "type": "dataset"
+ },
+ "purposeful-activity-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "activity_count",
+    "value": 1
+   },
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": "activity"
+   },
+   {
+    "key": "iati_version",
+    "value": "2.03"
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "9c369db9-6e6c-49ef-aa9a-4d1e648641c3",
+  "license_id": "",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "purposeful-activity-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2026-09-01T12:25:00+00:00",
+   "description": "",
+   "id": "ab097fbe-857b-cd78-3a61-6a96c4d7fae0",
+   "image_url": null,
+   "is_organization": true,
+   "name": "purposeful",
+   "state": "active",
+   "title": "We Are Purposeful",
+   "type": "organization"
+  },
+  "owner_org": "ab097fbe-857b-cd78-3a61-6a96c4d7fae0",
+  "private": false,
+  "publisher_country": "SL",
+  "publisher_iati_id": "SL-NRA-1000052362",
+  "publisher_organization_type": "22",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/xml/mergedActivityXml/purposeful-activities.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "purposeful-activity-publisher",
+  "type": "dataset"
+ },
+ "purposeful-organisation-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": "organisation"
+   },
+   {
+    "key": "iati_version",
+    "value": "2.03"
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "f2bee86d-1a7b-4d8d-b827-732c5b05557d",
+  "license_id": "",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "purposeful-organisation-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2026-09-01T12:25:00+00:00",
+   "description": "",
+   "id": "ab097fbe-857b-cd78-3a61-6a96c4d7fae0",
+   "image_url": null,
+   "is_organization": true,
+   "name": "purposeful",
+   "state": "active",
+   "title": "We Are Purposeful",
+   "type": "organization"
+  },
+  "owner_org": "ab097fbe-857b-cd78-3a61-6a96c4d7fae0",
+  "private": false,
+  "publisher_country": "SL",
+  "publisher_iati_id": "SL-NRA-1000052362",
+  "publisher_organization_type": "22",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/organizationXmlFiles/purposeful-organisation.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "purposeful-organisation-publisher",
   "type": "dataset"
  },
  "pv-activity-publisher": {
@@ -587456,7 +585334,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2970
+    "value": 2979
    },
    {
     "key": "country",
@@ -588745,6 +586623,80 @@
   ],
   "state": "active",
   "title": "said-org",
+  "type": "dataset"
+ },
+ "sak-organisation-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": "organisation"
+   },
+   {
+    "key": "iati_version",
+    "value": "2.03"
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "b0a49ca7-f2a0-4e40-9896-cd16e5c304a6",
+  "license_id": "cc-by",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "sak-organisation-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2026-12-02T08:20:00+00:00",
+   "description": "",
+   "id": "1f7eee53-e44b-4e33-8907-518d9469bf40",
+   "image_url": null,
+   "is_organization": true,
+   "name": "sak",
+   "state": "active",
+   "title": "Insamlingsstiftelsen Ankaret (Ankarstiftelsen)",
+   "type": "organization"
+  },
+  "owner_org": "1f7eee53-e44b-4e33-8907-518d9469bf40",
+  "private": false,
+  "publisher_country": "SE",
+  "publisher_iati_id": "SE-ON-875002-7800",
+  "publisher_organization_type": "60",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/organizationXmlFiles/sak-organisation.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "sak-organisation-publisher",
   "type": "dataset"
  },
  "samdhana_institute-activity": {
@@ -604616,7 +602568,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1127
+    "value": 1128
    },
    {
     "key": "country",
@@ -604850,7 +602802,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 705
+    "value": 711
    },
    {
     "key": "country",
@@ -604928,7 +602880,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1094
+    "value": 1003
    },
    {
     "key": "country",
@@ -605006,7 +602958,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1194
+    "value": 1459
    },
    {
     "key": "country",
@@ -605084,7 +603036,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1292
+    "value": 944
    },
    {
     "key": "country",
@@ -605162,7 +603114,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1617
+    "value": 1519
    },
    {
     "key": "country",
@@ -605240,7 +603192,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1656
+    "value": 1959
    },
    {
     "key": "country",
@@ -605318,7 +603270,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1761
+    "value": 1905
    },
    {
     "key": "country",
@@ -605396,7 +603348,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1983
+    "value": 1830
    },
    {
     "key": "country",
@@ -605474,7 +603426,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2423
+    "value": 2286
    },
    {
     "key": "country",
@@ -605552,7 +603504,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2700
+    "value": 2556
    },
    {
     "key": "country",
@@ -605630,7 +603582,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2678
+    "value": 2506
    },
    {
     "key": "country",
@@ -605786,7 +603738,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2406
+    "value": 2700
    },
    {
     "key": "country",
@@ -605864,7 +603816,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2598
+    "value": 2700
    },
    {
     "key": "country",
@@ -605942,7 +603894,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 890
+    "value": 938
    },
    {
     "key": "country",
@@ -610089,6 +608041,80 @@
   ],
   "state": "active",
   "title": "sinda-org",
+  "type": "dataset"
+ },
+ "sipri-organisation-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": "organisation"
+   },
+   {
+    "key": "iati_version",
+    "value": "2.03"
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "20c18ecf-7d4b-4777-b2aa-a3e02fa2c76f",
+  "license_id": "odc-by",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "sipri-organisation-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2026-12-15T14:07:00+00:00",
+   "description": "",
+   "id": "f77620e4-7598-4421-911e-3ee544cba7dc",
+   "image_url": null,
+   "is_organization": true,
+   "name": "sipri",
+   "state": "active",
+   "title": "Stockholm International Peace Research Institute",
+   "type": "organization"
+  },
+  "owner_org": "f77620e4-7598-4421-911e-3ee544cba7dc",
+  "private": false,
+  "publisher_country": "SE",
+  "publisher_iati_id": "SE-ON-802006-2660",
+  "publisher_organization_type": "60",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/organizationXmlFiles/sipri-organisation.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "sipri-organisation-publisher",
   "type": "dataset"
  },
  "siren-jo": {
@@ -641234,7 +639260,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 3
+    "value": 4
    },
    {
     "key": "country",
@@ -808952,7 +806978,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 168
+    "value": 170
    },
    {
     "key": "country",
@@ -809030,7 +807056,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 153
+    "value": 155
    },
    {
     "key": "country",
@@ -809654,7 +807680,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 157
+    "value": 159
    },
    {
     "key": "country",
@@ -809810,7 +807836,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 50
+    "value": 52
    },
    {
     "key": "country",
@@ -809966,7 +807992,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 345
+    "value": 347
    },
    {
     "key": "country",
@@ -810044,7 +808070,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 117
+    "value": 109
    },
    {
     "key": "country",
@@ -811682,7 +809708,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 91
+    "value": 93
    },
    {
     "key": "country",
@@ -811760,7 +809786,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 156
+    "value": 158
    },
    {
     "key": "country",
@@ -812540,7 +810566,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1690
+    "value": 1694
    },
    {
     "key": "country",
@@ -813008,7 +811034,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 39
+    "value": 41
    },
    {
     "key": "country",
@@ -815816,7 +813842,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 106
+    "value": 110
    },
    {
     "key": "country",
@@ -816514,7 +814540,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 107
+    "value": 109
    },
    {
     "key": "country",
@@ -816826,7 +814852,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 177
+    "value": 179
    },
    {
     "key": "country",
@@ -816982,7 +815008,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 121
+    "value": 123
    },
    {
     "key": "country",
@@ -817372,7 +815398,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 110
+    "value": 112
    },
    {
     "key": "country",
@@ -817684,7 +815710,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 186
+    "value": 188
    },
    {
     "key": "country",
@@ -818464,7 +816490,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 64
+    "value": 66
    },
    {
     "key": "country",
@@ -818620,7 +816646,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 99
+    "value": 101
    },
    {
     "key": "country",
@@ -819868,7 +817894,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 96
+    "value": 98
    },
    {
     "key": "country",
@@ -969705,6 +967731,80 @@
   "title": "wapa-prg22",
   "type": "dataset"
  },
+ "warchild_sweden-organisation-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": "organisation"
+   },
+   {
+    "key": "iati_version",
+    "value": "2.03"
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "25e41c3a-bb0d-4c89-8bea-60e88e18317c",
+  "license_id": "notspecified",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "warchild_sweden-organisation-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2026-01-12T14:25:00+00:00",
+   "description": "",
+   "id": "4a9a9458-f2cd-5e9f-3664-696504bf2c6a",
+   "image_url": null,
+   "is_organization": true,
+   "name": "warchild_sweden",
+   "state": "active",
+   "title": "Insamlingsstiftelsen War Child",
+   "type": "organization"
+  },
+  "owner_org": "4a9a9458-f2cd-5e9f-3664-696504bf2c6a",
+  "private": false,
+  "publisher_country": "SE",
+  "publisher_iati_id": "SE-ON-802479-5828",
+  "publisher_organization_type": "21",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/organizationXmlFiles/warchild_sweden-organisation.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "warchild_sweden-organisation-publisher",
+  "type": "dataset"
+ },
  "warchildholland-activity": {
   "author": null,
   "author_email": null,
@@ -1029700,7 +1027800,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 174
+    "value": 175
    },
    {
     "key": "country",
@@ -1030402,7 +1028502,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 168
+    "value": 169
    },
    {
     "key": "country",
@@ -1030714,7 +1028814,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 242
+    "value": 243
    },
    {
     "key": "country",
@@ -1032118,7 +1030218,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 224
+    "value": 223
    },
    {
     "key": "country",
@@ -1033054,7 +1031154,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 217
+    "value": 218
    },
    {
     "key": "country",
@@ -1034068,7 +1032168,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 250
+    "value": 251
    },
    {
     "key": "country",
@@ -1034146,7 +1032246,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 251
+    "value": 253
    },
    {
     "key": "country",
@@ -1034302,7 +1032402,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 189
+    "value": 190
    },
    {
     "key": "country",
@@ -1036642,7 +1034742,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 194
+    "value": 195
    },
    {
     "key": "country",
@@ -1037578,7 +1035678,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 146
+    "value": 148
    },
    {
     "key": "country",
@@ -1039524,7 +1037624,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 29
+    "value": 30
    },
    {
     "key": "country",
@@ -1039992,7 +1038092,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 205
+    "value": 204
    },
    {
     "key": "country",
@@ -1040382,7 +1038482,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 226
+    "value": 229
    },
    {
     "key": "country",
@@ -1040850,7 +1038950,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 152
+    "value": 153
    },
    {
     "key": "country",
@@ -1041240,7 +1039340,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 268
+    "value": 269
    },
    {
     "key": "country",
@@ -1041786,7 +1039886,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 247
+    "value": 248
    },
    {
     "key": "country",
@@ -1042644,7 +1040744,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 171
+    "value": 170
    },
    {
     "key": "country",
@@ -1042878,7 +1040978,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 232
+    "value": 234
    },
    {
     "key": "country",
@@ -1043814,7 +1041914,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 234
+    "value": 235
    },
    {
     "key": "country",
@@ -1045181,6 +1043281,80 @@
   ],
   "state": "active",
   "title": "wlrc_aau-activity",
+  "type": "dataset"
+ },
+ "wlrc_aau-organisation": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": "organisation"
+   },
+   {
+    "key": "iati_version",
+    "value": "2.03"
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "272ddbc7-2ef2-4473-a4fb-ce1f0eeddf43",
+  "license_id": "cc-by",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "wlrc_aau-organisation",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2025-12-01T11:37:00+00:00",
+   "description": "",
+   "id": "89f87699-7c3b-47e7-819f-14446ed8f832",
+   "image_url": null,
+   "is_organization": true,
+   "name": "wlrc_aau",
+   "state": "active",
+   "title": "Water & Land Resource Center",
+   "type": "organization"
+  },
+  "owner_org": "89f87699-7c3b-47e7-819f-14446ed8f832",
+  "private": false,
+  "publisher_country": "ET",
+  "publisher_iati_id": "XI-GRID-grid.473464.6",
+  "publisher_organization_type": "80",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://aidstream.s3.us-west-2.amazonaws.com/xml/wlrc_aau-org.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "wlrc_aau-organisation",
   "type": "dataset"
  },
  "wnf-activity": {
