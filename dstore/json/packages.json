@@ -155711,6 +155711,80 @@
   "title": "deltares-activities",
   "type": "dataset"
  },
+ "deltares-activity-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": null
+   },
+   {
+    "key": "iati_version",
+    "value": null
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "6a4ac4c1-3e9d-4b7a-851d-9adc7ac36928",
+  "license_id": "other-open",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "deltares-activity-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2025-12-01T11:43:00+00:00",
+   "description": "",
+   "id": "19669880-007e-4cfc-8760-5675e2eeeb87",
+   "image_url": null,
+   "is_organization": true,
+   "name": "deltares",
+   "state": "active",
+   "title": "Stichting Deltares",
+   "type": "organization"
+  },
+  "owner_org": "19669880-007e-4cfc-8760-5675e2eeeb87",
+  "private": false,
+  "publisher_country": "NL",
+  "publisher_iati_id": "NL-KVK-41146461",
+  "publisher_organization_type": "60",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/xml/mergedActivityXml/deltares-activities.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "deltares-activity-publisher",
+  "type": "dataset"
+ },
  "deltares-organisation-publisher": {
   "author": null,
   "author_email": null,
@@ -319165,6 +319239,80 @@
   "title": "gcf-organisation",
   "type": "dataset"
  },
+ "gci-organisation-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": "organisation"
+   },
+   {
+    "key": "iati_version",
+    "value": "2.03"
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "5558190a-8588-4976-994a-e518fc3197f4",
+  "license_id": "",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "gci-organisation-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2026-12-16T12:19:00+00:00",
+   "description": "",
+   "id": "ca4536be-1c74-4758-a9af-7e0ba8082919",
+   "image_url": null,
+   "is_organization": true,
+   "name": "gci",
+   "state": "active",
+   "title": "Global Communities Inc",
+   "type": "organization"
+  },
+  "owner_org": "ca4536be-1c74-4758-a9af-7e0ba8082919",
+  "private": false,
+  "publisher_country": "US",
+  "publisher_iati_id": "US-SAM-ED1ZKHMLK527",
+  "publisher_organization_type": "21",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/organizationXmlFiles/gci-organisation.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "gci-organisation-publisher",
+  "type": "dataset"
+ },
  "gdi-activities": {
   "author": null,
   "author_email": null,
@@ -376286,7 +376434,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 15
+    "value": 16
    },
    {
     "key": "country",
@@ -379250,7 +379398,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 23
+    "value": 24
    },
    {
     "key": "country",
@@ -379328,7 +379476,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 37
+    "value": 36
    },
    {
     "key": "country",
@@ -410195,20 +410343,16 @@
   "creator_user_id": null,
   "extras": [
    {
-    "key": "activity_count",
-    "value": 1
-   },
-   {
     "key": "country",
     "value": null
    },
    {
     "key": "filetype",
-    "value": "activity"
+    "value": null
    },
    {
     "key": "iati_version",
-    "value": "2.03"
+    "value": null
    },
    {
     "key": "language",
@@ -410223,7 +410367,7 @@
     "value": null
    }
   ],
-  "id": "94712c30-11cc-5f9a-0031-69b80c7718d5",
+  "id": "d2bf55f4-5fd3-4bcb-9ce3-62183e1afe4f",
   "license_id": "",
   "license_title": "",
   "maintainer": null,
@@ -421579,7 +421723,7 @@
   "title": "irishaid-2022-activity",
   "type": "dataset"
  },
- "irishaid-2023-updated-activity": {
+ "irishaid-2023-activity-updated": {
   "author": null,
   "author_email": null,
   "creator_user_id": null,
@@ -421618,7 +421762,7 @@
   "license_title": "",
   "maintainer": null,
   "maintainer_email": null,
-  "name": "irishaid-2023-updated-activity",
+  "name": "irishaid-2023-activity-updated",
   "num_resources": 1,
   "organization": {
    "approval_status": "approved",
@@ -421649,15 +421793,15 @@
     "position": 0,
     "resource_type": null,
     "state": "active",
-    "url": "https://assets.ireland.ie/documents/Ireland_ODA_2023_20261118.xml",
+    "url": "https://assets.ireland.ie/documents/2023_IrishAid_Workbook_Final_Dates_UPDATED_20261207.xml",
     "url_type": null
    }
   ],
   "state": "active",
-  "title": "irishaid-2023-updated-activity",
+  "title": "irishaid-2023-activity-updated",
   "type": "dataset"
  },
- "irishaid-2024-activity": {
+ "irishaid-2024-activity-updated": {
   "author": null,
   "author_email": null,
   "creator_user_id": null,
@@ -421696,7 +421840,7 @@
   "license_title": "",
   "maintainer": null,
   "maintainer_email": null,
-  "name": "irishaid-2024-activity",
+  "name": "irishaid-2024-activity-updated",
   "num_resources": 1,
   "organization": {
    "approval_status": "approved",
@@ -421727,12 +421871,12 @@
     "position": 0,
     "resource_type": null,
     "state": "active",
-    "url": "https://assets.ireland.ie/documents/2024_IrishAid_Workbook_21.05.26_-_uploaded_to_CoVE.xml",
+    "url": "https://assets.ireland.ie/documents/2024_IrishAid_Workbook_updated_20261207.xml",
     "url_type": null
    }
   ],
   "state": "active",
-  "title": "irishaid-2024-activity",
+  "title": "irishaid-2024-activity-updated",
   "type": "dataset"
  },
  "irishaid-2025-activity": {
@@ -585420,7 +585564,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2993
+    "value": 2992
    },
    {
     "key": "country",
@@ -603122,7 +603266,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 959
+    "value": 1034
    },
    {
     "key": "country",
@@ -603200,7 +603344,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1265
+    "value": 1530
    },
    {
     "key": "country",
@@ -603278,7 +603422,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1240
+    "value": 1016
    },
    {
     "key": "country",
@@ -603356,7 +603500,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1578
+    "value": 1624
    },
    {
     "key": "country",
@@ -603434,7 +603578,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1776
+    "value": 1515
    },
    {
     "key": "country",
@@ -603512,7 +603656,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1839
+    "value": 1977
    },
    {
     "key": "country",
@@ -603590,7 +603734,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1857
+    "value": 1818
    },
    {
     "key": "country",
@@ -603668,7 +603812,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2479
+    "value": 2501
    },
    {
     "key": "country",
@@ -603824,7 +603968,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2700
+    "value": 2674
    },
    {
     "key": "country",
@@ -603902,7 +604046,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2450
+    "value": 2678
    },
    {
     "key": "country",
@@ -603980,7 +604124,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2550
+    "value": 2406
    },
    {
     "key": "country",
@@ -604058,7 +604202,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2678
+    "value": 2598
    },
    {
     "key": "country",
