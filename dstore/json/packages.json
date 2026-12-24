@@ -116968,7 +116968,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1839
+    "value": 1842
    },
    {
     "key": "country",
@@ -308466,7 +308466,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 17
+    "value": 19
    },
    {
     "key": "country",
@@ -316494,7 +316494,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1311
+    "value": 1313
    },
    {
     "key": "country",
@@ -316572,7 +316572,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1703
+    "value": 1709
    },
    {
     "key": "country",
@@ -316650,7 +316650,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 484
+    "value": 481
    },
    {
     "key": "country",
@@ -316728,7 +316728,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1136
+    "value": 1137
    },
    {
     "key": "country",
@@ -334473,6 +334473,80 @@
   ],
   "state": "active",
   "title": "gi-toc-activity-publisher",
+  "type": "dataset"
+ },
+ "gi_sweden-activity-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": null
+   },
+   {
+    "key": "iati_version",
+    "value": null
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "1d079708-f2b3-44cd-b9e1-7e213bd369e1",
+  "license_id": "",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "gi_sweden-activity-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2026-02-24T21:08:00+00:00",
+   "description": "",
+   "id": "cd4a4c10-7c63-a9c9-383b-699e133fb9b6",
+   "image_url": null,
+   "is_organization": true,
+   "name": "gi_sweden",
+   "state": "active",
+   "title": "Global Idé ideell förening",
+   "type": "organization"
+  },
+  "owner_org": "cd4a4c10-7c63-a9c9-383b-699e133fb9b6",
+  "private": false,
+  "publisher_country": "SE",
+  "publisher_iati_id": "SE-ON-802497-5123",
+  "publisher_organization_type": "22",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/xml/mergedActivityXml/gi_sweden-activities.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "gi_sweden-activity-publisher",
   "type": "dataset"
  },
  "gi_sweden-organisation-publisher": {
@@ -410348,7 +410422,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 0
+    "value": 1
    },
    {
     "key": "country",
@@ -410375,7 +410449,7 @@
     "value": null
    }
   ],
-  "id": "94712c30-11cc-5f9a-0031-69b80c7718d5",
+  "id": "d2bf55f4-5fd3-4bcb-9ce3-62183e1afe4f",
   "license_id": "",
   "license_title": "",
   "maintainer": null,
@@ -519750,7 +519824,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 60
+    "value": 61
    },
    {
     "key": "country",
@@ -559464,7 +559538,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 3
+    "value": 4
    },
    {
     "key": "country",
@@ -572629,6 +572703,80 @@
   ],
   "state": "active",
   "title": "r4d-organisation-publisher",
+  "type": "dataset"
+ },
+ "ra-organisation-publisher": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": "organisation"
+   },
+   {
+    "key": "iati_version",
+    "value": "2.03"
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "31a5ea0c-a4b9-493b-9878-98b8c71cdd40",
+  "license_id": "other-pd",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "ra-organisation-publisher",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2026-12-18T13:05:00+00:00",
+   "description": "",
+   "id": "5de08b97-b320-4564-8469-c4fd8d723d5f",
+   "image_url": null,
+   "is_organization": true,
+   "name": "ra",
+   "state": "active",
+   "title": "Swedish National Archives (Riksarkivet)",
+   "type": "organization"
+  },
+  "owner_org": "5de08b97-b320-4564-8469-c4fd8d723d5f",
+  "private": false,
+  "publisher_country": "SE",
+  "publisher_iati_id": "SE-ON-202100-1074",
+  "publisher_organization_type": "10",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://iatipublisher-prod.s3.amazonaws.com/organizationXmlFiles/ra-organisation.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "ra-organisation-publisher",
   "type": "dataset"
  },
  "rabi3-activities": {
@@ -590219,6 +590367,80 @@
   "title": "scm-org",
   "type": "dataset"
  },
+ "scnl-1027": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": null
+   },
+   {
+    "key": "iati_version",
+    "value": null
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "31e0e12e-ef3a-46d2-98a7-4279a987b9bb",
+  "license_id": "other-open",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "scnl-1027",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2025-12-01T11:41:00+00:00",
+   "description": "",
+   "id": "6cdf2aaf-db36-4912-bd53-8eeaebc2ab8f",
+   "image_url": null,
+   "is_organization": true,
+   "name": "scnl",
+   "state": "active",
+   "title": "Save the Children Netherlands",
+   "type": "organization"
+  },
+  "owner_org": "6cdf2aaf-db36-4912-bd53-8eeaebc2ab8f",
+  "private": false,
+  "publisher_country": "NL",
+  "publisher_iati_id": "NL-KVK-41201463",
+  "publisher_organization_type": "21",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://aidstream.s3.us-west-2.amazonaws.com/xml/scnl-1027.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "scnl-1027",
+  "type": "dataset"
+ },
  "scnl-289": {
   "author": null,
   "author_email": null,
@@ -603040,7 +603262,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1128
+    "value": 1130
    },
    {
     "key": "country",
@@ -603118,7 +603340,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1308
+    "value": 1275
    },
    {
     "key": "country",
@@ -603196,7 +603418,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1385
+    "value": 1418
    },
    {
     "key": "country",
@@ -603352,7 +603574,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1024
+    "value": 1269
    },
    {
     "key": "country",
@@ -603430,7 +603652,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1076
+    "value": 1176
    },
    {
     "key": "country",
@@ -603508,7 +603730,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1448
+    "value": 1188
    },
    {
     "key": "country",
@@ -603586,7 +603808,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1653
+    "value": 1569
    },
    {
     "key": "country",
@@ -603664,7 +603886,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1935
+    "value": 1953
    },
    {
     "key": "country",
@@ -603742,7 +603964,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1560
+    "value": 1986
    },
    {
     "key": "country",
@@ -603820,7 +604042,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1857
+    "value": 1434
    },
    {
     "key": "country",
@@ -603898,7 +604120,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2462
+    "value": 2435
    },
    {
     "key": "country",
@@ -603976,7 +604198,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2556
+    "value": 2674
    },
    {
     "key": "country",
@@ -604132,7 +604354,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2700
+    "value": 2470
    },
    {
     "key": "country",
@@ -604288,7 +604510,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 2524
+    "value": 2556
    },
    {
     "key": "country",
@@ -604366,7 +604588,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 888
+    "value": 978
    },
    {
     "key": "country",
@@ -1062306,7 +1062528,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 1
+    "value": 4
    },
    {
     "key": "country",
@@ -1065374,7 +1065596,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 10
+    "value": 11
    },
    {
     "key": "country",
