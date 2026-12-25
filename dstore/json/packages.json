@@ -111173,6 +111173,80 @@
   "title": "carenederland-activities",
   "type": "dataset"
  },
+ "carenederland-activity": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": null,
+  "extras": [
+   {
+    "key": "country",
+    "value": null
+   },
+   {
+    "key": "filetype",
+    "value": null
+   },
+   {
+    "key": "iati_version",
+    "value": null
+   },
+   {
+    "key": "language",
+    "value": null
+   },
+   {
+    "key": "secondary_publisher",
+    "value": null
+   },
+   {
+    "key": "validation_status",
+    "value": null
+   }
+  ],
+  "id": "c9400d19-d308-4bb5-b11d-e889bce0f29f",
+  "license_id": "odc-by",
+  "license_title": "",
+  "maintainer": null,
+  "maintainer_email": null,
+  "name": "carenederland-activity",
+  "num_resources": 1,
+  "organization": {
+   "approval_status": "approved",
+   "created": "2025-12-01T11:41:00+00:00",
+   "description": "",
+   "id": "baacf005-5c99-476c-a836-69e62a01bcb6",
+   "image_url": null,
+   "is_organization": true,
+   "name": "carenederland",
+   "state": "active",
+   "title": "CARE Nederland",
+   "type": "organization"
+  },
+  "owner_org": "baacf005-5c99-476c-a836-69e62a01bcb6",
+  "private": false,
+  "publisher_country": "NL",
+  "publisher_iati_id": "NL-KVK-41158230",
+  "publisher_organization_type": "21",
+  "publisher_source_type": "",
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "description": "",
+    "format": "IATI-XML",
+    "mimetype_inner": null,
+    "name": null,
+    "position": 0,
+    "resource_type": null,
+    "state": "active",
+    "url": "https://aidstream.s3.us-west-2.amazonaws.com/xml/carenederland-activities.xml",
+    "url_type": null
+   }
+  ],
+  "state": "active",
+  "title": "carenederland-activity",
+  "type": "dataset"
+ },
  "carenederland-org": {
   "author": null,
   "author_email": null,
@@ -268197,7 +268271,7 @@
   "title": "energy_saving_trust-ke",
   "type": "dataset"
  },
- "energy_saving_trust-org": {
+ "energy_saving_trust-organisation": {
   "author": null,
   "author_email": null,
   "creator_user_id": null,
@@ -268232,7 +268306,7 @@
   "license_title": "",
   "maintainer": null,
   "maintainer_email": null,
-  "name": "energy_saving_trust-org",
+  "name": "energy_saving_trust-organisation",
   "num_resources": 1,
   "organization": {
    "approval_status": "approved",
@@ -268268,7 +268342,7 @@
    }
   ],
   "state": "active",
-  "title": "energy_saving_trust-org",
+  "title": "energy_saving_trust-organisation",
   "type": "dataset"
  },
  "energy_saving_trust-us": {
@@ -334473,80 +334547,6 @@
   ],
   "state": "active",
   "title": "gi-toc-activity-publisher",
-  "type": "dataset"
- },
- "gi_sweden-activity-publisher": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": null
-   },
-   {
-    "key": "iati_version",
-    "value": null
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "1d079708-f2b3-44cd-b9e1-7e213bd369e1",
-  "license_id": "",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "gi_sweden-activity-publisher",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2026-02-24T21:08:00+00:00",
-   "description": "",
-   "id": "cd4a4c10-7c63-a9c9-383b-699e133fb9b6",
-   "image_url": null,
-   "is_organization": true,
-   "name": "gi_sweden",
-   "state": "active",
-   "title": "Global Idé ideell förening",
-   "type": "organization"
-  },
-  "owner_org": "cd4a4c10-7c63-a9c9-383b-699e133fb9b6",
-  "private": false,
-  "publisher_country": "SE",
-  "publisher_iati_id": "SE-ON-802497-5123",
-  "publisher_organization_type": "22",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://iatipublisher-prod.s3.amazonaws.com/xml/mergedActivityXml/gi_sweden-activities.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "gi_sweden-activity-publisher",
   "type": "dataset"
  },
  "gi_sweden-organisation-publisher": {
@@ -531878,7 +531878,7 @@
   "extras": [
    {
     "key": "activity_count",
-    "value": 507
+    "value": 508
    },
    {
     "key": "country",
@@ -590365,80 +590365,6 @@
   ],
   "state": "active",
   "title": "scm-org",
-  "type": "dataset"
- },
- "scnl-1027": {
-  "author": null,
-  "author_email": null,
-  "creator_user_id": null,
-  "extras": [
-   {
-    "key": "country",
-    "value": null
-   },
-   {
-    "key": "filetype",
-    "value": null
-   },
-   {
-    "key": "iati_version",
-    "value": null
-   },
-   {
-    "key": "language",
-    "value": null
-   },
-   {
-    "key": "secondary_publisher",
-    "value": null
-   },
-   {
-    "key": "validation_status",
-    "value": null
-   }
-  ],
-  "id": "31e0e12e-ef3a-46d2-98a7-4279a987b9bb",
-  "license_id": "other-open",
-  "license_title": "",
-  "maintainer": null,
-  "maintainer_email": null,
-  "name": "scnl-1027",
-  "num_resources": 1,
-  "organization": {
-   "approval_status": "approved",
-   "created": "2025-12-01T11:41:00+00:00",
-   "description": "",
-   "id": "6cdf2aaf-db36-4912-bd53-8eeaebc2ab8f",
-   "image_url": null,
-   "is_organization": true,
-   "name": "scnl",
-   "state": "active",
-   "title": "Save the Children Netherlands",
-   "type": "organization"
-  },
-  "owner_org": "6cdf2aaf-db36-4912-bd53-8eeaebc2ab8f",
-  "private": false,
-  "publisher_country": "NL",
-  "publisher_iati_id": "NL-KVK-41201463",
-  "publisher_organization_type": "21",
-  "publisher_source_type": "",
-  "resources": [
-   {
-    "cache_last_updated": null,
-    "cache_url": null,
-    "description": "",
-    "format": "IATI-XML",
-    "mimetype_inner": null,
-    "name": null,
-    "position": 0,
-    "resource_type": null,
-    "state": "active",
-    "url": "https://aidstream.s3.us-west-2.amazonaws.com/xml/scnl-1027.xml",
-    "url_type": null
-   }
-  ],
-  "state": "active",
-  "title": "scnl-1027",
   "type": "dataset"
  },
  "scnl-289": {
